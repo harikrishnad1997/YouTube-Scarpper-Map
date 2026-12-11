@@ -31445,5 +31445,56 @@
       ],
       "summary": "Established as a humble street side pushcart by Giradhari Lal from Mathura in the 1960s and moved to its present location in 1980, Samosa Centre is a 60-year-old iconic Mysuru eatery currently managed by his son, Naveen Lal. Famous for its North Indian snacks such as samosas, kachoris, and sweet delicacies like gulab jamuns and pedas."
     }
+  ],
+  "Kusum Lunch Home": [
+    {
+      "title": "Mangaluru's Incredible Vegetarian Food Discovery! | Kusum Lunch Home",
+      "link": "https://www.youtube.com/watch?v=S9uR8rbK9M8",
+      "lat": 12.8705116,
+      "long": 74.8345827,
+      "address": "Alake, Kodailbail, Mangaluru, Karnataka 575001",
+      "ph_no": "+91 824 249 6069",
+      "cuisine": [
+        "GSB",
+        "Mangalorean",
+        "Coastal Karnataka",
+        "South Indian"
+      ],
+      "price": "$",
+      "v_n_ng": "Veg",
+      "best_dishes": [
+        {
+          "name": "Vegetarian Meal",
+          "summary": "An extraordinary spread celebrating seasonal produce, family recipes, and GSB culinary traditions.",
+          "price": "Rs. 300"
+        },
+        {
+          "name": "Patrode Gashi",
+          "summary": "Traditional dish featuring colocasia leaf rolls cooked in a rich, spiced coconut gravy.",
+          "price": ""
+        },
+        {
+          "name": "Alvathi",
+          "summary": "A traditional GSB curry made on auspicious occasions using colocasia leaves and seasonal produce.",
+          "price": ""
+        },
+        {
+          "name": "Podis",
+          "summary": "Crispy fried vegetable fritters made fresh with seasonal ingredients.",
+          "price": ""
+        },
+        {
+          "name": "Doodh Pak",
+          "summary": "A delicious traditional dessert made with sweetened rich milk.",
+          "price": ""
+        },
+        {
+          "name": "Kashi Halwa",
+          "summary": "A classic sweet dish prepared using ash gourd.",
+          "price": ""
+        }
+      ],
+      "summary": "Kusum Lunch Home in Mangaluru serves authentic, traditional Goud Saraswat Brahmin (GSB) vegetarian meals celebrating seasonal local produce, family recipes, and handcrafted in-house masalas."
+    }
   ]
 }
