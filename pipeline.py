@@ -754,6 +754,10 @@ class MapGenerator:
                 zoom_start=7,
                 tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
                 attr="Esri",
+                # The map is embedded in the landing page; don't trap
+                # page scrolling when the pointer is over it. Zoom stays
+                # available via the +/- controls, pinch and double-click.
+                scrollWheelZoom=False,
             )
             Geocoder(position="topright").add_to(m)
             LocateControl().add_to(m)
