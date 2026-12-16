@@ -25,6 +25,15 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # Always start from the current tip of main, not the commit the
+          # run was originally created for. On a re-run, the default
+          # checkout is the original (now stale) SHA, and the push at the
+          # end gets rejected as non-fast-forward because the first
+          # attempt already pushed its update.
+          ref: main
+          # Full history so the rebase before pushing has a merge base.
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -56,6 +65,14 @@ jobs:
             echo "No data changes detected. Skipping git commit."
           else
             git commit -m "Automated daily map update [skip ci]"
+            # main may have moved while the pipeline ran (or this is a
+            # re-run). Rebase onto the current tip before pushing so the
+            # push fast-forwards instead of being rejected. -X theirs
+            # favours this run's freshly generated files if the same
+            # generated files changed upstream in the meantime (during a
+            # rebase, "theirs" is the commit being replayed, i.e. ours).
+            git fetch origin main
+            git rebase -X theirs origin/main
             git push
           fi
 
