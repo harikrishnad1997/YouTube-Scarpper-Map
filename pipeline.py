@@ -709,7 +709,7 @@ class GeminiEnricher:
 
 # ----------------------------------------------------------------------
 # Stage 4: Interactive Map Generation & Downstream Export
-    def backfill_dish_ratings(self, limit: Optional[int] = None, batch_size: int = 8) -> None:
+    def backfill_dish_ratings(self, limit: Optional[int] = None, batch_size: int = 20) -> None:
         """Score already-extracted best_dishes with the host's verdict (rating + iconic).
 
         One-time backfill for entries enriched before ratings existed; new
@@ -773,6 +773,11 @@ class GeminiEnricher:
                 parsed = json.loads(response_text) if response_text else None
             except Exception as call_err:
                 logger.error(f"Dish rating batch at {start} failed: {call_err}")
+                if "429" in str(call_err) or "RESOURCE_EXHAUSTED" in str(call_err):
+                    # Gemini free-tier daily quota (20 req/day/model): stop
+                    # here; the next daily run resumes from the checkpoint.
+                    logger.warning("Gemini quota exhausted; stopping backfill until next run.")
+                    break
                 parsed = None
             if isinstance(parsed, list):
                 for item in parsed:
