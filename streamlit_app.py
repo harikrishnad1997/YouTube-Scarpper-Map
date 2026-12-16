@@ -193,17 +193,27 @@ def render_folium_map(restaurants: list, height: int = 480, default_zoom: int = 
         # Signature Dishes List
         dishes_html = ""
         if dishes:
-            top_dishes = dishes[:3]
-            dish_items = "".join([
-                f'<li style="margin-bottom: 2px;">{html.escape(d.get("name", ""))}' +
-                (f' <span style="color: #6b7280; font-size: 11px;">({html.escape(str(d.get("price")))})</span>' if d.get("price") else "") +
-                '</li>'
-                for d in top_dishes if d.get("name")
-            ])
+            top_dishes = sorted(
+                [d for d in dishes if d.get("name")],
+                key=lambda d: (bool(d.get("iconic")), d.get("rating") or 0),
+                reverse=True,
+            )[:5]
+            def _dish_item(d):
+                item = f'<li style="margin-bottom: 2px;">{html.escape(d.get("name", ""))}'
+                if d.get("iconic"):
+                    item += ' <span style="background-color:#f59e0b;color:white;padding:1px 5px;border-radius:3px;font-size:10px;font-weight:700;">ICONIC</span>'
+                if d.get("rating") is not None:
+                    full = int(round(float(d["rating"])))
+                    item += f' <span style="color:#f59e0b;letter-spacing:1px;">{"★" * full}{"☆" * (5 - full)}</span>'
+                if d.get("price"):
+                    item += f' <span style="color: #6b7280; font-size: 11px;">({html.escape(str(d.get("price")))})</span>'
+                return item + '</li>'
+            dish_items = "".join(_dish_item(d) for d in top_dishes)
             if dish_items:
                 dishes_html = f'''
                 <div style="margin-top: 6px; font-size: 12px;">
-                    <strong style="color: #374151;">🍲 Signature Dishes:</strong>
+                    <strong style="color: #374151;">🍽 What Kripal ate</strong>
+                    <span style="color:#9ca3af;font-size:10px;">(stars = his verdict)</span>
                     <ul style="margin: 2px 0 4px 16px; padding: 0; color: #4b5563;">
                         {dish_items}
                     </ul>
