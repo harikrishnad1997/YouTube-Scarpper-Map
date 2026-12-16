@@ -145,7 +145,9 @@ class FoodGraphEngine:
                         dishes.append({
                             "name": name,
                             "summary": summary,
-                            "price": str(price).strip() if price else None
+                            "price": str(price).strip() if price else None,
+                            "rating": item.get("rating"),
+                            "iconic": bool(item.get("iconic")),
                         })
                 elif isinstance(item, str) and item.strip():
                     dishes.append({"name": item.strip(), "summary": "", "price": None})
@@ -159,7 +161,9 @@ class FoodGraphEngine:
                     dishes.append({
                         "name": name,
                         "summary": summary,
-                        "price": str(price).strip() if price else None
+                        "price": str(price).strip() if price else None,
+                        "rating": val.get("rating"),
+                        "iconic": bool(val.get("iconic")),
                     })
                 elif isinstance(val, str):
                     dishes.append({"name": name, "summary": val.strip(), "price": None})
@@ -314,12 +318,16 @@ class FoodGraphEngine:
             for dish in all_dishes:
                 dish_name = dish["name"]
                 dish_node_id = f"Dish::{dish_name.title()}"
+                existing = self.graph.nodes.get(dish_node_id, {})
+                ratings = [r for r in (existing.get("rating"), dish.get("rating")) if r is not None]
                 self.graph.add_node(
                     dish_node_id,
                     label=dish_name.title(),
                     node_type="Dish",
-                    summary=dish.get("summary", ""),
-                    price=dish.get("price"),
+                    summary=dish.get("summary", "") or existing.get("summary", ""),
+                    price=dish.get("price") or existing.get("price"),
+                    rating=max(ratings) if ratings else None,
+                    iconic=bool(existing.get("iconic") or dish.get("iconic")),
                 )
                 self.dish_nodes.add(dish_node_id)
                 self.graph.add_edge(
@@ -327,7 +335,9 @@ class FoodGraphEngine:
                     dish_node_id,
                     relation="KNOWN_FOR_DISH",
                     dish_summary=dish.get("summary", ""),
-                    price=dish.get("price")
+                    price=dish.get("price"),
+                    rating=dish.get("rating"),
+                    iconic=bool(dish.get("iconic")),
                 )
 
         # 6. Build Restaurant-to-Restaurant Similarity Edges
@@ -609,7 +619,32 @@ class FoodGraphEngine:
                     tooltip_parts.append(f"<a href='{attrs.get('maps_link')}' target='_blank'>Google Maps Link</a>")
                 if attrs.get("video_link"):
                     tooltip_parts.append(f"<a href='{attrs.get('video_link')}' target='_blank'>Watch YouTube Review</a>")
+                top_dishes = sorted(
+                    attrs.get("dishes") or [],
+                    key=lambda d: (bool(d.get("iconic")), d.get("rating") or 0),
+                    reverse=True,
+                )[:5]
+                if top_dishes:
+                    lines = []
+                    for d in top_dishes:
+                        line = d.get("name", "")
+                        if d.get("iconic"):
+                            line += " ⭐ iconic"
+                        if d.get("rating") is not None:
+                            full = int(round(float(d["rating"])))
+                            line += " " + "★" * full + "☆" * (5 - full)
+                        if d.get("price"):
+                            line += f" · {d['price']}"
+                        lines.append(line)
+                    tooltip_parts.append("<b>What Kripal ate:</b><br>" + "<br>".join(lines))
             elif node_type == "Dish":
+                if attrs.get("iconic"):
+                    tooltip_parts.append("<b>⭐ Iconic dish</b>")
+                if attrs.get("rating") is not None:
+                    full = int(round(float(attrs["rating"])))
+                    tooltip_parts.append(
+                        f"<b>Kripal's verdict:</b> {'★' * full}{'☆' * (5 - full)} ({attrs['rating']}/5)"
+                    )
                 if attrs.get("price"):
                     tooltip_parts.append(f"<b>Price:</b> {attrs.get('price')}")
                 if attrs.get("summary"):
@@ -619,9 +654,9 @@ class FoodGraphEngine:
                 "id": node_id,
                 "label": label,
                 "group": node_type,
-                "color": "#D32F2F" if (is_focal and node_type == "Restaurant") else type_colors.get(node_type, "#757575"),
+                "color": "#D32F2F" if (is_focal and node_type == "Restaurant") else ("#F9A825" if (node_type == "Dish" and attrs.get("iconic")) else type_colors.get(node_type, "#757575")),
                 "shape": type_shapes.get(node_type, "dot"),
-                "size": 26 if (is_focal and node_type == "Restaurant") else (20 if node_type in ("Restaurant", "Location") else 14),
+                "size": 26 if (is_focal and node_type == "Restaurant") else (20 if node_type in ("Restaurant", "Location") else (19 if (node_type == "Dish" and attrs.get("iconic")) else 14)),
                 "title": "<br>".join(tooltip_parts),
                 "font": {"color": "#FFFFFF" if node_type in ("Restaurant", "Location", "Cuisine") else "#212121", "size": 13, "face": "sans-serif"},
             })
@@ -671,6 +706,10 @@ class FoodGraphEngine:
                     d_price = d_data.get("price")
                     d_sum = d_data.get("summary")
                     dish_str = f"• {d_name}"
+                    if d_data.get("iconic"):
+                        dish_str += " (iconic dish)"
+                    if d_data.get("rating") is not None:
+                        dish_str += f" — Kripal's verdict {d_data['rating']}/5"
                     if d_price:
                         dish_str += f" ({d_price})"
                     if d_sum:
@@ -689,7 +728,7 @@ class FoodGraphEngine:
             if video_link:
                 context_lines.append(f"- YouTube Review: {video_link}")
             if dishes_info:
-                context_lines.append("- Highlight Dishes / Specialties:")
+                context_lines.append("- Dishes Kripal ate (verdict stars inferred from his review):")
                 context_lines.extend(dishes_info[:5])
             if summary:
                 context_lines.append(f"- FoodLoversTV Host Review & Notes: {summary}")
