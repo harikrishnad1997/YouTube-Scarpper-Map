@@ -485,7 +485,7 @@ class GeminiEnricher:
         self._model = None
 
     @track(name="pipeline_gemini_generate", type="llm", tags=["pipeline", "enrichment"])
-    def _generate(self, prompt: str) -> Optional[str]:
+    def _generate(self, prompt: str, system_instruction: Optional[str] = None) -> Optional[str]:
         """Generate content via google-generativeai SDK if available, or direct REST API."""
         if not self.api_key:
             raise ValueError(
@@ -493,7 +493,7 @@ class GeminiEnricher:
                 "or provide gemini_api.txt."
             )
 
-        system_instruction = (
+        system_instruction = system_instruction or (
             "You are a food and restaurant metadata extraction specialist. "
             "Extract structured restaurant details from the provided video title, description, and transcript.\n"
             "Required JSON fields:\n"
@@ -503,7 +503,10 @@ class GeminiEnricher:
             "- cuisine: list of strings (Cuisine classifications, including Indian state/region)\n"
             "- price: string ($, $$, $$$, $$$$, or $$$$$)\n"
             "- v_n_ng: string (Strictly one of: 'Veg', 'Non-veg', 'Vegan')\n"
-            "- best_dishes: list of objects with keys [name, summary, price]\n"
+            "- best_dishes: list of objects with keys [name, summary, price, rating, iconic] for the dishes the host actually ate/tried in the episode. "
+            "rating: number 1-5 (halves allowed) scoring the host's verdict from his reaction in the transcript "
+            "(5 = iconic/must-try, he raves about it; 4 = excellent; 3 = good; 2 = average; 1 = disappointing). "
+            "iconic: boolean, true only for the standout dish(es) the place is known for / the host calls iconic (usually 0-2 per restaurant).\n"
             "- summary: string (Highlight summary of the restaurant and review)\n"
             "Return a JSON array containing a single object with these keys."
         )
@@ -511,7 +514,7 @@ class GeminiEnricher:
         # 1. Try google.generativeai SDK if installed
         try:
             import google.generativeai as genai
-            if self._model is None:
+            if self._model is None or system_instruction != getattr(self, "_model_instruction", None):
                 genai.configure(api_key=self.api_key)
                 generation_config = {
                     "temperature": 0.2,
@@ -520,6 +523,7 @@ class GeminiEnricher:
                     "max_output_tokens": 4096,
                     "response_mime_type": "application/json",
                 }
+                self._model_instruction = system_instruction
                 self._model = genai.GenerativeModel(
                     model_name=self.model_name,
                     generation_config=generation_config,
@@ -705,6 +709,105 @@ class GeminiEnricher:
 
 # ----------------------------------------------------------------------
 # Stage 4: Interactive Map Generation & Downstream Export
+    def backfill_dish_ratings(self, limit: Optional[int] = None, batch_size: int = 8) -> None:
+        """Score already-extracted best_dishes with the host's verdict (rating + iconic).
+
+        One-time backfill for entries enriched before ratings existed; new
+        enrichments get rating/iconic directly from the extraction prompt.
+        Batched: several restaurants per Gemini call, scored from the stored
+        review summary + dish summaries. Only best_dishes is touched.
+        """
+        logger.info("=== Stage 3b: Dish rating backfill (host verdict stars) ===")
+        if not os.path.exists(self.output_json):
+            logger.warning(f"{self.output_json} not found; nothing to backfill.")
+            return
+        with open(self.output_json, "r", encoding="utf-8") as f:
+            data = json.load(f)
+
+        pending = []
+        for entries in data.values():
+            for entry in entries:
+                dishes = entry.get("best_dishes")
+                if isinstance(dishes, list) and any(
+                    isinstance(d, dict) and d.get("name") and d.get("rating") is None
+                    for d in dishes
+                ):
+                    pending.append(entry)
+        logger.info(f"Entries with unrated dishes: {len(pending)}")
+        if not pending:
+            return
+        if limit:
+            pending = pending[:limit]
+
+        system_instruction = (
+            "You score dishes from FoodLoversTV restaurant reviews. For each restaurant, "
+            "rate every listed dish 1-5 (halves allowed) by host Kripal Amanna's verdict as "
+            "reflected in the review summary and dish notes: 5 = iconic/must-try, he raves "
+            "about it; 4 = excellent; 3 = good; 2 = average; 1 = disappointing. Mark iconic=true "
+            "only for the standout dish(es) the place is known for (usually 0-2 per restaurant). "
+            "Return ONLY a JSON array: [{\"id\": <id>, \"dishes\": [{\"name\": <exact dish name>, "
+            "\"rating\": <number>, \"iconic\": <boolean>}]}] covering every input id and dish."
+        )
+
+        rated = 0
+        for start in range(0, len(pending), batch_size):
+            batch = pending[start:start + batch_size]
+            payload = [
+                {
+                    "id": i,
+                    "restaurant": e.get("rest_name") or e.get("title") or "",
+                    "summary": e.get("summary") or "",
+                    "dishes": [
+                        {"name": d.get("name"), "summary": d.get("summary") or "",
+                         "price": d.get("price")}
+                        for d in e["best_dishes"] if isinstance(d, dict) and d.get("name")
+                    ],
+                }
+                for i, e in enumerate(batch)
+            ]
+            try:
+                response_text = self._generate(
+                    json.dumps(payload, ensure_ascii=False),
+                    system_instruction=system_instruction,
+                )
+                parsed = json.loads(response_text) if response_text else None
+            except Exception as call_err:
+                logger.error(f"Dish rating batch at {start} failed: {call_err}")
+                parsed = None
+            if isinstance(parsed, list):
+                for item in parsed:
+                    if not isinstance(item, dict):
+                        continue
+                    idx = item.get("id")
+                    if not isinstance(idx, int) or not (0 <= idx < len(batch)):
+                        continue
+                    scores = {
+                        str(d.get("name", "")).strip().lower(): d
+                        for d in item.get("dishes", []) if isinstance(d, dict)
+                    }
+                    for dish in batch[idx]["best_dishes"]:
+                        if not isinstance(dish, dict):
+                            continue
+                        score = scores.get(str(dish.get("name", "")).strip().lower())
+                        if not score:
+                            continue
+                        try:
+                            rating = float(score.get("rating"))
+                        except (TypeError, ValueError):
+                            continue
+                        dish["rating"] = max(1.0, min(5.0, rating))
+                        dish["iconic"] = bool(score.get("iconic"))
+                        rated += 1
+                # Checkpoint after every batch so a failed run keeps progress.
+                with open(self.output_json, "w", encoding="utf-8") as f:
+                    json.dump(data, f, indent=4)
+                logger.info(f"Rated dishes so far: {rated} "
+                            f"({min(start + batch_size, len(pending))}/{len(pending)} entries)")
+            if self.sleep_time > 0:
+                time.sleep(self.sleep_time)
+        logger.info(f"Dish rating backfill done: {rated} dishes rated.")
+
+
 # ----------------------------------------------------------------------
 
 class MapGenerator:
@@ -786,9 +889,51 @@ class MapGenerator:
                 price = info.get("price", "")
                 cuisine = info.get("cuisine", "")
                 summary = info.get("summary", "")
+                best_dishes = info.get("best_dishes") or []
 
                 # Clean popup HTML
                 cuisine_str = ", ".join(cuisine) if isinstance(cuisine, list) else str(cuisine)
+
+                # "What Kripal ate": dishes he tried, iconic first, then by his verdict stars
+                import html as _html
+                dish_rows = ""
+                if isinstance(best_dishes, list):
+                    rated_dishes = [d for d in best_dishes if isinstance(d, dict) and d.get("name")]
+                    rated_dishes.sort(
+                        key=lambda d: (bool(d.get("iconic")), d.get("rating") or 0),
+                        reverse=True,
+                    )
+                    items = []
+                    for d in rated_dishes[:5]:
+                        stars = ""
+                        try:
+                            r = float(d.get("rating"))
+                            full = int(round(r))
+                            stars = "★" * full + "☆" * (5 - full)
+                        except (TypeError, ValueError):
+                            pass
+                        iconic_badge = (
+                            " <span style='background:#f39c12;color:white;padding:1px 5px;"
+                            "border-radius:3px;font-size:10px;font-weight:bold;'>ICONIC</span>"
+                            if d.get("iconic") else ""
+                        )
+                        price_txt = f" · {_html.escape(str(d['price']))}" if d.get("price") else ""
+                        stars_txt = (
+                            f" <span style='color:#f39c12;letter-spacing:1px;'>{stars}</span>"
+                            if stars else ""
+                        )
+                        items.append(
+                            f"<li style='margin:2px 0;'>{_html.escape(str(d['name']))}"
+                            f"{iconic_badge}{stars_txt}"
+                            f"<span style='color:#888;'>{price_txt}</span></li>"
+                        )
+                    if items:
+                        dish_rows = (
+                            "<p style='margin:8px 0 2px;font-size:12px;'><b>🍽 What Kripal ate</b> "
+                            "<span style='color:#888;font-size:10px;'>(stars = his verdict)</span></p>"
+                            "<ul style='margin:0;padding-left:16px;font-size:12px;'>"
+                            + "".join(items) + "</ul>"
+                        )
                 popup_html = f"""
                 <div style="font-family: Arial, sans-serif; min-width: 200px; max-width: 300px;">
                     <h3 style="margin: 0 0 5px 0; color: #2c3e50;">{rest_name}</h3>
@@ -801,6 +946,7 @@ class MapGenerator:
                         {f"<a href='{yt_link}' target='_blank' style='margin-right: 12px; color: #e74c3c; text-decoration: none; font-weight: bold;'>▶ YouTube Review</a>" if yt_link else ""}
                         <a href='{gmap_url}' target='_blank' style='color: #2980b9; text-decoration: none; font-weight: bold;'>📍 Google Maps</a>
                     </div>
+                    {dish_rows}
                     {f"<p style='margin-top: 8px; font-size: 11px; color: #555; max-height: 80px; overflow-y: auto;'>{summary}</p>" if summary else ""}
                 </div>
                 """
@@ -836,10 +982,25 @@ class MapGenerator:
                 })
 
                 # Prepare text representation for bot dataset
+                dishes_txt = ""
+                if isinstance(best_dishes, list):
+                    parts = []
+                    for d in best_dishes:
+                        if isinstance(d, dict) and d.get("name"):
+                            part = str(d["name"])
+                            if d.get("iconic"):
+                                part += " (iconic)"
+                            if d.get("rating") is not None:
+                                part += f" — Kripal's verdict {d['rating']}/5"
+                            if d.get("price"):
+                                part += f", {d['price']}"
+                            parts.append(part)
+                    if parts:
+                        dishes_txt = " Dishes Kripal ate: " + "; ".join(parts) + "."
                 chunk = (
                     f"Restaurant: {rest_name}. Type: {diet_type}. Price: {price}. "
-                    f"Cuisine: {cuisine_str}. Address: {address}. Summary: {summary}. "
-                    f"Video Review: {yt_link}"
+                    f"Cuisine: {cuisine_str}. Address: {address}. Summary: {summary}."
+                    f"{dishes_txt} Video Review: {yt_link}"
                 )
                 text_chunks.append(chunk)
 
@@ -981,6 +1142,7 @@ def main():
             sleep_time=args.sleep,
         )
         enricher.run(limit=args.limit)
+        enricher.backfill_dish_ratings(limit=args.limit)
 
     # Stage 4: Map & Downstream Export
     if args.run_all or args.stage == "map":
