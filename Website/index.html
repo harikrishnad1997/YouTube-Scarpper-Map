@@ -34,11 +34,11 @@
   nav{position:sticky;top:0;z-index:50;background:rgba(255,248,238,.92);
     backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   .nav-inner{display:flex;align-items:center;gap:18px;padding:12px 20px;max-width:1120px;margin:0 auto}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto}
+  .brand{display:flex;align-items:center;gap:10px;white-space:nowrap;flex:none;font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto}
   .brand svg{flex:none}
   .brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;line-height:1.2}
   .nav-links{display:flex;gap:20px}
-  .nav-links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+  .nav-links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
   .nav-links a:hover{color:var(--accent-dark)}
   @media(max-width:640px){.nav-links{gap:14px}.nav-links a{font-size:14px}.nav-links .hide-sm{display:none}}
 
@@ -151,7 +151,11 @@
   @media(max-width:640px){
     .wrap{padding:0 16px}
     .nav-inner{padding:10px 16px;gap:12px}
+    .brand{font-size:15px;gap:7px}
+    .brand svg{width:24px;height:24px}
     .brand small{display:none}
+    .nav-links{gap:13px}
+    .nav-links a{font-size:13.5px}
     .hero-inner{padding:44px 16px 40px}
     .hero h1{font-size:34px;margin:14px 0 10px}
     .hero p.lede{font-size:16px;margin-bottom:20px}
@@ -188,7 +192,7 @@
     </a>
     <div class="nav-links">
       <a href="#map">Map</a>
-      <a href="#chatbot">AI Concierge</a>
+      <a href="#chatbot">AI Chat</a>
       <a class="hide-sm" href="#gallery">Gallery</a>
       <a class="hide-sm" href="#about">About</a>
       <a href="#contact">Contact</a>
