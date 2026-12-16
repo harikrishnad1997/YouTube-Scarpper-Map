@@ -17,9 +17,6 @@ concurrency:
 
 jobs:
   update-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
 
     steps:
@@ -77,13 +74,25 @@ jobs:
           fi
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: 'Website'
 
+  # Deploy runs as its own job, after the upload job has finished.
+  # deploy-pages lists the run's artifacts as soon as it starts; in the
+  # same job as the upload that list can still be empty (eventual
+  # consistency), failing with "No artifacts named github-pages were
+  # found" right after a successful upload (runs #94 and #95).
+  deploy:
+    needs: update-and-deploy
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
