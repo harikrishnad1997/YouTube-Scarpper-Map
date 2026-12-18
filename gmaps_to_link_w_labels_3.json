@@ -35724,7 +35724,9 @@
                 {
                     "name": "Veg Meal",
                     "summary": "A good old-fashioned traditional vegetarian meal served in a vintage setting.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": true
                 }
             ],
             "summary": "Palm Grove, located at Ballal Residency in Bengaluru, is a vintage vegetarian restaurant celebrated for its classic, good old-fashioned vegetarian meals."
@@ -35750,22 +35752,30 @@
                 {
                     "name": "Bonda Rasam",
                     "summary": "Robustly flavoured bonda rasam rated 9/10.",
-                    "price": "79"
+                    "price": "79",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "South Indian Thali",
                     "summary": "Sumptuously tasty South Indian limited thali rated 8/10.",
-                    "price": "242"
+                    "price": "242",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Basundi",
                     "summary": "Rich sweet dessert rated 8/10.",
-                    "price": "115"
+                    "price": "115",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Pulpy Grape Juice",
                     "summary": "Refreshing pulpy grape drink rated 7.5/10.",
-                    "price": "155"
+                    "price": "155",
+                    "rating": 3.5,
+                    "iconic": false
                 }
             ],
             "summary": "Palm Grove, located at Ballal Residency on Residency Road in Bengaluru, is a classic 90s vegetarian restaurant known for its cosy ambience, popular tiffins, Bonda Rasam, and delicious South Indian Thali."
@@ -35793,7 +35803,9 @@
                 {
                     "name": "Filter Coffee Tiramisu",
                     "summary": "A creative fusion dessert combining traditional South Indian filter coffee flavor with classic Italian tiramisu.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Buco is a new-age cafe in Mangaluru that blends modern cafe culture with traditional flavors, featuring innovative fusion offerings like Filter Coffee Tiramisu."
@@ -35840,22 +35852,30 @@
                 {
                     "name": "Andres Passion (Passionfruit Vanilla Cold Brew)",
                     "summary": "Refreshing cold brew infused with passionfruit and vanilla flavors.",
-                    "price": "Rs. 238"
+                    "price": "Rs. 238",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Baguette Rusk",
                     "summary": "Crispy and light baguette rusk, perfect pairing with coffee.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "A classic, well-brewed filter coffee.",
-                    "price": "Rs. 85"
+                    "price": "Rs. 85",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Tiramisu",
                     "summary": "A rich dessert treat.",
-                    "price": "Rs. 285"
+                    "price": "Rs. 285",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Buco Caf\u00e9 is a modern, new-age caf\u00e9 in Mangaluru offering artisan coffee drinks like passionfruit cold brew, classic filter coffee, baguette rusks, and fresh desserts in a relaxing ambiance."
@@ -35882,12 +35902,16 @@
                 {
                     "name": "Kebabs",
                     "summary": "Flavorful and freshly grilled North Indian kebabs.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Curries",
                     "summary": "Rich and flavorful North Indian curries.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Treat is a popular neighbourhood gem in Indiranagar, Bengaluru, known for serving delicious North Indian kebabs and rich curries."
@@ -35912,32 +35936,44 @@
                 {
                     "name": "Barrah Kebab",
                     "summary": "Tender, well-spiced mutton kebabs cooked to perfection.",
-                    "price": "Rs. 275"
+                    "price": "Rs. 275",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Mawa Malai Kulfi",
                     "summary": "Rich, creamy, and authentic traditional Indian frozen dessert.",
-                    "price": "Rs. 120"
+                    "price": "Rs. 120",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Meat Beliram",
                     "summary": "A rich and flavorful traditional Punjabi mutton curry.",
-                    "price": "Rs. 290"
+                    "price": "Rs. 290",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Seekh Kebab",
                     "summary": "Juicy and delicious spiced minced mutton kebabs.",
-                    "price": "Rs. 260"
+                    "price": "Rs. 260",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Tandoori Chicken",
                     "summary": "Classic smoky roasted tandoori chicken.",
-                    "price": "Rs. 160"
+                    "price": "Rs. 160",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Baingan Bharta",
                     "summary": "Comforting smoky roasted eggplant curry.",
-                    "price": "Rs. 170"
+                    "price": "Rs. 170",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Established in the early 1990s, Treat is a classic neighbourhood gem in Indiranagar, Bengaluru. It serves authentic Delhi-style Punjabi fare including a variety of rich curries, succulent kebabs, breads, and classic desserts, retaining its culinary charm over three decades."
@@ -35988,32 +36024,44 @@
                 {
                     "name": "Arcot Lamb Chops",
                     "summary": "Tender lamb chops coated in flavorful Arcot-style spices, rated 9.5/10.",
-                    "price": "Rs. 400 (half portion)"
+                    "price": "Rs. 400 (half portion)",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Burmese Khaoswe",
                     "summary": "Aromatic and rich Burmese coconut curry noodle bowl, rated 9/10.",
-                    "price": "Rs. 265 (half portion)"
+                    "price": "Rs. 265 (half portion)",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Akasaka Mushrooms",
                     "summary": "Flavorful pan-Asian mushroom starter, rated 8.5/10.",
-                    "price": "Rs. 240 (half portion)"
+                    "price": "Rs. 240 (half portion)",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Kung Pao Chicken",
                     "summary": "Spicy and savory chicken with peanuts and Asian flavors, rated 8.5/10.",
-                    "price": "Rs. 275 (half portion)"
+                    "price": "Rs. 275 (half portion)",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Dhansak",
                     "summary": "Classic Parsi style mutton curry with cooked lentils and rice, rated 8/10.",
-                    "price": "Rs. 375 (half portion)"
+                    "price": "Rs. 375 (half portion)",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Tob Tim Krob",
                     "summary": "Refreshing Thai dessert made with crunchy water chestnuts in coconut milk, rated 8.5/10.",
-                    "price": "Rs. 295"
+                    "price": "Rs. 295",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Ebony is one of Bengaluru's oldest and iconic 90s fine-dining multi-cuisine restaurants, located on the 13th floor on MG Road. It offers a nostalgic, high-elevation dining experience featuring a wide menu ranging from regional Indian specialities like Arcot Lamb Chops to Asian hits like Burmese Khaoswe."
@@ -36040,7 +36088,9 @@
                 {
                     "name": "Set Dosa",
                     "summary": "Light and fluffy set dosa roasted with generous lashings of benne and tuppa, served with chutney-sauteed onion and a ladle of hot melted butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Established over 30 years ago in Hassan, Sri Gajanana Refreshments is famous for its iconic light and fluffy set dosa roasted with butter and ghee, paired uniquely with chutney-sauteed onions and hot melted butter."
@@ -36065,12 +36115,16 @@
                 {
                     "name": "Tuppa Set Dosae",
                     "summary": "Popular ghee set dosa served fresh.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Benne Dosa",
                     "summary": "Rich butter dosa, a signature specialty of the place.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Sri Gajananna Refreshments in Hassan, Karnataka, is a popular breakfast spot renowned for serving delicious traditional Tuppa Set Dosae and Benne Dosa."
@@ -36095,22 +36149,30 @@
                 {
                     "name": "Tuppa Set Dosae",
                     "summary": "Light and fluffy set dosa topped with chutney, saut\u00e9ed onions, and molten butter/ghee.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Benne Khali Dosae",
                     "summary": "Soft and airy butter dosa cooked with generous lashings of butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Benne Masala Dosae",
                     "summary": "Crispy butter masala dosa roasted to perfection with butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Vade Sambar",
                     "summary": "Crispy fritter served with rich, flavorful sambar.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Established over 30 years ago, Sri Gajanana Refreshments is a modest vegetarian eatery in Hassan famous for its delicious dosas roasted with generous amounts of butter (benne) and ghee (tuppa). Their stand-out dish is the light, fluffy Tuppa Set Dosae served with saut\u00e9ed onions, butter, and chutney."
@@ -36138,12 +36200,16 @@
                 {
                     "name": "Burgers",
                     "summary": "Quality, honestly priced burgers prepared by a passionate solo owner.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Fries",
                     "summary": "Crispy side served alongside burgers.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Agni's is a popular one-man shop in Mangaluru known for serving quality, honestly priced burgers, fried chicken, fish, and fries."
@@ -36170,17 +36236,23 @@
                 {
                     "name": "Coastal Chicken Burger",
                     "summary": "Juicy chicken thigh burger made with a distinct coastal touch and precise seasoning.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Bondas Fry",
                     "summary": "Fresh and crispy fried calamari rings.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Fish Crumb Fry",
                     "summary": "Chunky, flakey Indian salmon crumb-fried to perfection.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Run entirely by a one-man army, Raveen Keshav Pai, Agni's in Kodialbail, Mangalore offers quality, freshly made, honestly priced burgers, sandwiches, and seafood fry items crafted with immense care and precision."
@@ -36207,42 +36279,58 @@
                 {
                     "name": "Avocado Bombay Bhel",
                     "summary": "A modern coastal spin on classic street-style puffed rice bhel with avocado.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Parsee Patra Ni Machi",
                     "summary": "Traditional Parsee steamed fish wrapped in banana leaf with green chutney.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Calicut Pepper Crab",
                     "summary": "Flavorful crab preparation seasoned with black pepper in Kerala Calicut style.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Iyengar Masala Maska Bun",
                     "summary": "Soft spiced bun served with a generous spread of butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Kodava Pandi Curry",
                     "summary": "Traditional Coorg-style dark, rich, and spicy pork curry.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Alleppey Fish Curry",
                     "summary": "Tangy and creamy fish curry prepared with raw mango and coconut milk.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Inji Puli Ribs",
                     "summary": "Tender ribs coated with a sweet, sour, and ginger-tamarind glaze.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Elaneer Payasam",
                     "summary": "Delicate and refreshing tender coconut dessert.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Jhol is a highly acclaimed restaurant in Bangkok offering a refined, gourmet take on coastal and regional Indian cuisines from coast-to-coast across India."
@@ -36270,37 +36358,51 @@
                 {
                     "name": "Avocado Bombay Bhel",
                     "summary": "A delightful coastal interpretation of street-style puffed rice bhel elevated with avocado.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Parsee Patra Ni Machi",
                     "summary": "Parsi-style spiced fish wrapped and steamed in banana leaves.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Calicut Pepper Crab",
                     "summary": "Succulent crab tossed in fragrant Kerala Calicut black pepper and aromatic spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Kundapura Ghee Roast",
                     "summary": "Classic coastal Karnataka-style chicken cooked with roasted spice paste and rich ghee.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Kodava Pandi Curry",
                     "summary": "Authentic Coorg-style pork curry seasoned with dark roasted spices and kachampuli vinegar.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Alleppey Fish Curry",
                     "summary": "Traditional Kerala-style fish curry infused with raw mango and coconut.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Elaneer Payasam",
                     "summary": "Refreshing dessert made with delicate tender coconut flesh and milk.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Jhol by Chef Hari Nayak is a Michelin-rated restaurant in Bangkok specializing in Coastal Indian cuisine. Celebrating authentic dishes from Gujarat, Konkan, Karwar, Mangalore, Kerala, Chennai, Odisha, and Bengal, the menu offers sophisticated multi-course tasting experiences that showcase India's rich coastal culinary heritage for a global audience."
@@ -36328,7 +36430,9 @@
                 {
                     "name": "Chikmagalur Biryani",
                     "summary": "A famous local style biryani from a iconic 50-year-old shop in town.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Hotel Taj is an iconic 50-year-old biryani shop located on IG Road in Chikmagalur, famous for serving authentic local biryani."
@@ -36354,17 +36458,23 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "Moist, deep-flavoured biryani cooked over a traditional wood-fired stove combining three rice varieties and choicest cuts of lamb.",
-                    "price": "Rs. 257"
+                    "price": "Rs. 257",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Kabab",
                     "summary": "Deliciously seasoned and deep-fried chicken kabab.",
-                    "price": "Rs. 115"
+                    "price": "Rs. 115",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Sukka",
                     "summary": "Flavorful, spicy semi-dry mutton preparation.",
-                    "price": "Rs. 219"
+                    "price": "Rs. 219",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Taj is a 50-year-old landmark eatery in Chikkamagaluru, famous for its wood-fired mutton biryani made with a unique blend of three rice varieties and succulent cuts of mutton."
@@ -36392,7 +36502,9 @@
                 {
                     "name": "Chikmagalur Mutton Biryani",
                     "summary": "Classic local style biryani served at this iconic 50-year-old eatery in Chikmagalur.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Hotel Taj is a historic 50-year-old biryani destination in Chikmagalur, famous for serving authentic local Karnataka-style biryani."
@@ -36418,17 +36530,23 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "Cooked over a wood-fired stove combining three rice varieties and choicest cuts of lamb to create a moist, deep-flavoured biryani.",
-                    "price": "Rs. 257"
+                    "price": "Rs. 257",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Kabab",
                     "summary": "Popular spiced fried chicken kabab starter.",
-                    "price": "Rs. 115"
+                    "price": "Rs. 115",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Sukka",
                     "summary": "Flavorful, dry-spiced mutton dish.",
-                    "price": "Rs. 219"
+                    "price": "Rs. 219",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Taj is a half-a-century-old iconic biryani spot in Chikkamagaluru where the biryani master cooks over a wood-fired stove, combining three rice varieties and quality mutton to make a moist, deeply rich biryani."
@@ -36456,7 +36574,9 @@
                 {
                     "name": "Chikmagalur Biryani",
                     "summary": "Iconic regional style biryani served at this 50-year-old eatery.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Hotel Taj is an iconic 50-year-old biryani shop in Chikkamagaluru, widely popular for its traditional regional biryani and legacy flavors."
@@ -36482,17 +36602,23 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "A half-century-old iconic wood-fired biryani cooked using three rice varieties and tender cuts of lamb to create a moist, deep-flavoured dish.",
-                    "price": "Rs. 257"
+                    "price": "Rs. 257",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Kabab",
                     "summary": "Crispy and savory deep-fried chicken kabab appetizer.",
-                    "price": "Rs. 115"
+                    "price": "Rs. 115",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Sukka",
                     "summary": "Richly spiced and dry-cooked traditional mutton sukka.",
-                    "price": "Rs. 219"
+                    "price": "Rs. 219",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Taj is a legendary 50-year-old restaurant in Chikmagalur, famous for its signature moist and aromatic mutton biryani cooked over a traditional wood-fired stove by an experienced biryani master."
@@ -38260,6 +38386,35 @@
                 }
             ],
             "summary": "Kusum Lunch Home in Mangaluru serves authentic, traditional Goud Saraswat Brahmin (GSB) vegetarian meals celebrating seasonal local produce, family recipes, and handcrafted in-house masalas."
+        }
+    ],
+    "https://maps.app.goo.gl/pwmBZJqZM637rrYy5": [
+        {
+            "title": "Carrying Forward His Grandfather's Dosa Legacy! Ramanna Hotel, Maddur",
+            "link": "https://www.youtube.com/watch?v=d9WTFxiXlrE",
+            "description": "Some food traditions don't need an elaborate menu. Sometimes, all it takes is one good dish, made the same way for generations. \n\nTucked away in Maddur, just a short detour off the Mysuru highway, is Ramanna Hotel, a humble little eatery that has been drawing breakfast lovers for decades.\n\nFor over 50 years, this modest establishment has stayed true to a remarkably simple offering: khali dosae, served with a fiery kempu menasu (red chilli) chutney, onion palya and just a little butter.\n\nThe tradition started with the late Ramanna and continues today through his grandson Nandesh, who carries forward his grandfather's legacy.\n\nInside this rustic little eatery, there's a wood-fired hanchu, a handful of benches and a steady stream of diners who wouldn't think twice about taking a detour for their favourite breakfast.\n\nI finally made that stop on my way to Mysuru, and now I understand why this little dosae destination has remained so special for so many years.\n\nJoin me on another Gourmet On The Road adventure!\n\nWhat I ate:\nKhali Dosae\n9/10\nRs. 50\n\nIf you enjoyed this episode, please LIKE, SHARE and SUBSCRIBE to Food Lovers TV.\n\nHappy Eating! \ud83d\ude4f\nKripal Amanna\nGourmet On The Road & Founder,\nFood Lovers TV\n\n\ud83d\udccd Details:\nRamanna Hotel, H2JP+VMF, Madduru - Malavalli Rd, T.B.circle, Maddur, Karnataka 571428; tel: +91 98868 55898\nGoogle Maps: https://maps.app.goo.gl/pwmBZJqZM637rrYy5   \n\n\n\u2764\ufe0f SUPPORT FOOD LOVERS TV \u2764\ufe0f\nIf you enjoyed this video, please consider supporting Food Lovers TV by joining our membership community on YouTube by hitting the \u2018Join\u2019 button below or on the home page. You could pledge a nominal sum and receive special privileges like behind-the-scenes footage, shoot updates, access to live Q&A's and more. You could also support us on our Patreon page.\n\n\ud83d\udd17https://www.youtube.com/channel/UC-Lq6oBPTgTXT_K-ylWL6hg/join\nhttps://www.patreon.com/foodloverstv\n\nOur vision at Food Lovers TV is to be India\u2019s most vibrant, and more importantly, trusted food content platform. As you may be aware, content on Food Lovers TV is free of commercial constraints as guided by our credo: truth in food. We seek out deserving stories to be told sans any financial consideration from eateries featured. We have chosen not to put up a paywall as we want our rich content to remain accessible to all. Independent food journalism \u2013 free for everyone, supported by those who can.\n\nYou can also make a one-time, direct contribution via UPI to our bank account (UPI details as below)\nA/c name: Hospitality Initiatives India Pvt. Ltd.\neditor-foodlovers.in@okhdfcbank\nPlease email the transfer details to info@foodlovers.in once you have made a contribution.\n\nNote: This is purely voluntary, no compulsions.\nThank you.\nTeam FLTV\n\ud83d\ude4f\ud83d\ude0b\n\n\ud83d\udd17Subscribe: https://www.youtube.com/@FoodLoversTV\nConnect: \ud83d\udcf8 Instagram: https://www.instagram.com/foodloversindia\nhttps://www.instagram.com/kripalamanna\n\ud83d\udcd8 Facebook: https://www.facebook.com/foodloversmag\nSubscribe To our second channel at https://www.youtube.com/c/KripalAmannaVlogs\n\n#GourmetOnTheRoad #FoodLoversTV #KripalAmanna #RamannaHotel #Maddur #MaddurFood #MaddurDosa #Dosae #KhaliDosae #KarnatakaFood #KarnatakaCuisine #SouthIndianFood #SouthIndianBreakfast #TraditionalFood #FoodHeritage #HiddenFoodGems #BengaluruMysuruHighway #FoodTravel #IndianStreetFood #BreakfastSpecial",
+            "transcription": "No transcript available (type object 'YouTubeTranscriptApi' has no attribute 'list_transcripts')",
+            "lat": 12.582187,
+            "long": 77.0340996,
+            "rest_name": "Ramanna Hotel",
+            "address": "Ramanna Hotel, H2JP+VMF, Madduru - Malavalli Rd, T.B.circle, Maddur, Karnataka 571428",
+            "ph_no": "+91 98868 55898",
+            "cuisine": [
+                "South Indian",
+                "Karnataka"
+            ],
+            "price": "$",
+            "v_n_ng": "Veg",
+            "best_dishes": [
+                {
+                    "name": "Khali Dosae",
+                    "summary": "Soft and airy khali dosae cooked on a traditional wood-fired hanchu, served with fiery kempu menasu (red chilli) chutney, onion palya, and a dab of butter.",
+                    "price": "Rs. 50",
+                    "rating": 4.5,
+                    "iconic": true
+                }
+            ],
+            "summary": "Ramanna Hotel is a modest, 50-year-old eatery in Maddur celebrated for carrying forward late founder Ramanna's legacy through his grandson Nandesh. The rustic stop off the Mysuru highway is renowned for serving simple yet delicious wood-fired khali dosae paired with spicy red chilli chutney and onion palya."
         }
     ]
 }
