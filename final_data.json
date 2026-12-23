@@ -1212,7 +1212,9 @@
         {
           "name": "Kotte Kadubu",
           "summary": "Steamed rice cake cooked in a cup fashioned out of jackfruit leaves, giving it a unique aroma.",
-          "price": null
+          "price": null,
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "This eatery in Bengaluru serves authentic South Canara cuisine using ingredients sourced from Kundapura.  A must-try is their signature dish, Kotte Kadubu - a rice cake steamed in jackfruit leaves, which imparts a unique aroma to the dish. "
@@ -1237,27 +1239,37 @@
         {
           "name": "Mandakki Upakari",
           "summary": "Made with red puffed rice thats tossed with their \u2018secret\u2019 podi mix and onions, topped with grated coconut and plenty of peanuts. This is the sort of fun snack that one should share with friends whilst you wait for some of the other substantial tiffin items.",
-          "price": "Rs. 30"
+          "price": "Rs. 30",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kotte Kadubu",
           "summary": "The kotte kadubu here is made the traditional way, steamed in cups fashioned of jackfruit leaves that lends the kadubu a distinct aroma. Theres a hint of tartness from the fermentation, the red tomato chutney makes for a sprightly partner to the gentle flavoured kadubu, with its tangy, slightly spice, sour and nutty character. The vegetable sagu adds to the nutritional quotient of this tasty tiffin.",
-          "price": "Rs. 25"
+          "price": "Rs. 25",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Jagli Masala Dosa",
           "summary": "This creation of Suhas Karanth seems to be inspired by the 99-variety dosa ilk. The dosa is smeared with a paste of potatoes, spicy podi and ghee, as it is roasted to a crisp on the tava. Folded, flattened and cut into two, this dosa creation makes for an interesting snack if you are the sort who is acquiesce to pushing the envelope for what a masala dosa can be.",
-          "price": "Rs. 58"
+          "price": "Rs. 58",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kolkatte",
           "summary": "Steamed in a banana leaf, this steamed dumpling of urad dal batter, is stained lightly with the colour of the leaf. Slightly pasty and dense in its texture, and studded with whole peppercorns that lend their tingling touch. Whilst the red chutney adds zing, next time, I would also ask for some of the nutritious vegetable saagu to complement the austerity of this steamed dumpling.",
-          "price": "Rs. 25"
+          "price": "Rs. 25",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Banana Kesari Bath",
           "summary": "The ripe banana heroes this velvety-textured dish from the start to finish, definitely order a plate of this to close your tindi experience here.",
-          "price": "Rs. 25"
+          "price": "Rs. 25",
+          "rating": 4.5,
+          "iconic": false
         }
       ],
       "summary": "Jagli Tindi is a restaurant started by a couple, Raksha Prasad and Suhas Karanth, who left their MNC jobs to pursue their passion for food. They serve traditional vegetarian tiffin from their native South Canara, with recipes passed down from their grandmother. The ingredients are sourced from Kundapura to maintain authenticity.  The restaurant, now in Banashankari, offers a delicious and affordable menu. Some of their must-try dishes include the Mandakki Upakari, Kotte Kadubu, Jagli Masala Dosa, Kolkatte, and Banana Kesari Bath. What makes this eatery unique is the couples dedication to preserving and sharing the traditional flavors of South Canara."
@@ -11355,42 +11367,58 @@
         {
           "name": "Vanjaram Fry",
           "summary": "Perfectly cooked fish with a crispy masala crust. The masala isn't spicy and complements the fish well. A squeeze of lemon enhances the flavors.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Mutton Curry",
           "summary": "Tender mutton pieces in a creamy curry. The mutton is cooked for over an hour, making it incredibly soft and flavorful. The fat melts in your mouth, adding to the richness.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 5.0,
+          "iconic": true
         },
         {
           "name": "Naatu Kozhi Roast",
           "summary": "A large leg piece of country chicken cooked with a spicy and flavorful masala. The chicken is tender and pink, having absorbed all the spices.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Chicken Pepper Fry",
           "summary": "Crispy and dry chicken cooked with pepper and curry leaves. The flavors are intense and the chicken is cooked to perfection.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Mutton Pepper Fry",
           "summary": "Similar to the chicken pepper fry, but with mutton. The mutton flavor is more prominent than the pepper in this dish.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Naatu Kozhi Liver",
           "summary": "Country chicken liver cooked to a powdery softness. The flavors are deep and savory.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Mutton Chukka",
           "summary": "Mutton cooked with gravy that has been reduced slightly, resulting in a semi-gravy consistency. The mutton is cooked perfectly, as always.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kothu Parotta",
           "summary": "Parotta mashed up with eggs, onions, tomatoes, curry leaves, pepper, and other spices. A comforting and flavorful dish.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video is a throwback to a visit to Mangala Vilas in Salem, a restaurant known for its traditional non-vegetarian Tamil cuisine, particularly Kongunadu dishes. The restaurant has been serving delicious food since 1958.  \n\nThe host takes us behind the scenes to see the preparation of their signature Mangala masala, a blend of 15 spices that forms the base of their dishes. They use fresh, high-quality ingredients, including country chicken and mutton. \n\nThe dishes are praised for their robust flavors and the perfect cooking of the meat.  The host tries various dishes, including Vanjaram Fry, Mutton Curry, Naatu Kozhi Roast, and Pepper Fry. Each dish is unique and highlights the restaurant's expertise in South Indian non-vegetarian cuisine. \n\nHighlight: What makes Mangala Vilas stand out is its dedication to traditional cooking methods and the use of fresh, local ingredients. The host emphasizes the tenderness and juiciness of the meat, a testament to their slow cooking process and the use of the special Mangala masala. The popularity of the restaurant among locals further reinforces its authenticity and delicious food. "
@@ -11767,12 +11795,16 @@
         {
           "name": "Dum Rot",
           "summary": "It's a dessert that delights you in its nuances when you dig deep in you will taste the creaminess of the koa and on the outside you'll taste the chewy character of that roat where that combination has roasted in that oven. I like this roasted pasta caramelized and it's crunchy I love the manna in which some of that raisin and that godamdi has toasted yellow",
-          "price": []
+          "price": [],
+          "rating": 5.0,
+          "iconic": true
         },
         {
           "name": "Kara Bun",
           "summary": "This biscuit is rather crumbly in its texture and now some of that biscuit curry leaf pepper over there pepper green chili cola. It quite mimics the flavor of the karabakh but with a bit of the warmth that probably comes from pepper",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "VB Bakery is one of the oldest eateries in VV puram food street and they serve amazing  dum rot which is basically the buddha kumalakai. They also serve kara bun"
@@ -11923,42 +11955,58 @@
         {
           "name": "Dal Poori",
           "summary": "A weighty, comforting lentil-based puri, scored 8/10",
-          "price": "Rs. 90"
+          "price": "Rs. 90",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Methi Poori",
           "summary": "A flavorful puri made with dried fenugreek leaves, scored 9/10",
-          "price": "Rs. 90"
+          "price": "Rs. 90",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Aloo Wadi Ki Subzi",
           "summary": "A lentil-based gravy with potatoes, flavored with asafoetida and amchur, scored 9/10",
-          "price": "Rs. 90"
+          "price": "Rs. 90",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Samosa",
           "summary": "A crispy, flaky samosa with a flavorful potato and pea filling, scored 8/10",
-          "price": "Rs. 30"
+          "price": "Rs. 30",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kachori",
           "summary": "A must-try dish with a crispy outer layer and generous lentil filling, scored 8.5/10",
-          "price": "Rs. 30"
+          "price": "Rs. 30",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Jalebi",
           "summary": "Freshly fried, crispy jalebi with a perfectly balanced sweetness, scored 9/10",
-          "price": "Rs. 45"
+          "price": "Rs. 45",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Gulab Jamun",
           "summary": "Stuffed gulab jamun with a delicate saffron flavor, scored 7.5/10",
-          "price": "Rs. 25"
+          "price": "Rs. 25",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Lassi",
           "summary": "Refreshing lassi with a hint of rose water, scored 7.5/10",
-          "price": "Rs. 70"
+          "price": "Rs. 70",
+          "rating": 3.5,
+          "iconic": false
         }
       ],
       "summary": "This small shop in Indiranagar, Bengaluru, offers authentic vegetarian flavors from Benares and Mathura in Uttar Pradesh. The dishes are known for their delicate flavors and the use of ingredients like lentil, fenugreek, and asafoetida. The highlight is the unique puris, made with either lentils or fenugreek, which are heavier and more flavorful than typical puris. The shop also offers a variety of snacks like samosas, kachoris, and sweets like jalebis and gulab jamun. The food is prepared without onion and garlic, making it a satvik option."
@@ -11983,22 +12031,30 @@
         {
           "name": "Mutton Kaima Unde",
           "summary": "Minced Mutton balls cooked in a spicy and flavorful gravy.",
-          "price": "Rs. 240"
+          "price": "Rs. 240",
+          "rating": 5.0,
+          "iconic": true
         },
         {
           "name": "Mutton Kurma",
           "summary": "Tender pieces of mutton cooked in a rich and aromatic gravy.",
-          "price": "Rs. 240"
+          "price": "Rs. 240",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Boti",
           "summary": "Slow-cooked mutton pieces with a unique blend of spices, known for its melt-in-the-mouth texture.",
-          "price": "Rs. 150"
+          "price": "Rs. 150",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Ragi Mudde",
           "summary": "Traditional finger millet dumplings served as a staple accompaniment.",
-          "price": "Rs. 25"
+          "price": "Rs. 25",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video features Rajanna Military Hotel, a hidden gem on Magadi Road in Vijayanagar, Bangalore.  Established 36 years ago, this eatery, run by Mr. Lakshman, who inherited the legacy from his late brother-in-law, offers a rustic and authentic dining experience. Known for its traditional non-vegetarian Karnataka cuisine, the highlight of Rajanna Military Hotel is its commitment to using age-old recipes and techniques. From grinding their masalas to cleaning the meat meticulously, every step is a testament to their dedication to preserving the authenticity of the flavors.  The mutton dishes, especially the Mutton Kaima Unde, are a must-try.  The video provides a glimpse into the simple yet flavorful dishes served on granite slabs in a homely setting.  The emphasis on fresh ingredients and traditional cooking methods makes this eatery a true culinary gem.  A visit to Rajanna Military Hotel is not just a meal, it's an experience of Karnataka's rich culinary heritage."
@@ -12102,22 +12158,30 @@
         {
           "name": "Mutton Chops",
           "summary": "The mutton is cooked till tender and peels away from the bone effortlessly, infused with a blend of coriander, green chilies and pepper, best enjoyed with uttapam.",
-          "price": null
+          "price": null,
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Royal Prawn Curry",
           "summary": "The prawns are cooked with a sweet and savory gravy, featuring a hint of coconut and onion, pairs well with rice.",
-          "price": null
+          "price": null,
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Ngati Holy Kolumbu",
           "summary": "This chicken curry is cooked with the skin on, allowing the flavors to penetrate the meat fully. It's a flavorful dish that highlights the essence of Mudaliar cuisine.",
-          "price": null
+          "price": null,
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Dukhi Wale Aloo",
           "summary": "The potatoes are soft and creamy, cooked in a tomato-based gravy that's well balanced and flavorful.",
-          "price": null
+          "price": null,
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "The video features a visit to the Experiential Learning Restaurant (ELR) at Christ University's Department of Hotel Management in Bengaluru. Run entirely by students, the restaurant offers a unique dining experience featuring authentic Indian cuisine. On this particular Friday, the students showcase their skills with a special Mother Cuisine theme, preparing traditional dishes from the Naidu, Mudaliar, and Uttar Pradesh regions.  The host is impressed by the variety and depth of flavors in each dish, highlighting the use of fresh ingredients and traditional cooking techniques. The ELR offers a glimpse into the future of Indian cuisine, where young chefs are passionate about preserving and showcasing their culinary heritage.  \nHighlight: What sets this restaurant apart is its commitment to providing students with hands-on experience in a real-world setting. The students are responsible for all aspects of the dining experience, from menu planning and food preparation to service and customer interaction, making it a truly immersive learning environment. "
@@ -12141,12 +12205,16 @@
         {
           "name": "Mutton Kheema Omelet",
           "summary": "Made with four eggs and minced mutton with Indian spices.",
-          "price": "300"
+          "price": "300",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Tiger Prawn Omelet",
           "summary": "Made with four eggs, tiger prawns, and a blend of vegetables and spices.",
-          "price": "500"
+          "price": "500",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "This video tells the story of Kumar and his wife, Rajalakshmi, who are trying to rebuild their omelette business, Egg Factor, after facing several setbacks including the demolition of their shop and the pandemic. The video highlights their resilience and the unique gourmet omelettes they create, made with fresh ingredients and cooked with precision. It features their signature Tiger Prawn Omelette and Mutton Kheema Omelette, both packed with flavor and enough to serve two. The host emphasizes the couple's dedication and encourages viewers to support their business.  \n\nHighlight: Kumar's dedication to quality is evident in his meticulous preparation, using fresh ingredients and taking the time to cook each omelette to perfection, ensuring a crispy exterior and a soft, flavorful interior."
@@ -12170,27 +12238,37 @@
         {
           "name": "Vada Pav",
           "summary": "A popular Mumbai street food snack",
-          "price": "Rs. 30"
+          "price": "Rs. 30",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Butter Vada Pav",
           "summary": "Vada pav with a generous helping of butter",
-          "price": "Rs. 35"
+          "price": "Rs. 35",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kutchi Dabeli",
           "summary": "A spicy and tangy snack",
-          "price": "Rs. 35"
+          "price": "Rs. 35",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Samosa",
           "summary": "A classic Indian snack",
-          "price": "Rs. 20"
+          "price": "Rs. 20",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Pav Bhaji",
           "summary": "A flavorful dish of mashed vegetables and bread",
-          "price": "Rs. 80"
+          "price": "Rs. 80",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video is about Sri Ganesha Bombay Vada Pav Stores, a small eatery in Seshadripuram, North Bengaluru. The store is known for its Mumbai-style street food, such as vada pav, pav bhaji, and dabeli. The host tries out several dishes, including vada pav, kutchi dabeli, samosa, and pav bhaji.  The highlight of the eatery is that the owner moved back to Bengaluru after learning the tricks of the trade for authentic Mumbai street food in Mumbai itself."
@@ -12218,7 +12296,9 @@
         {
           "name": "Davanagere Benne Dosae",
           "summary": "A unique take on the classic Davanagere benne dosa, adapted to the shop's own style.",
-          "price": null
+          "price": null,
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "This video highlights a tiny dosa shop in Malleshwaram, Bengaluru called Malleshwaram Dose Corner. The shop is known for its unique adaptation of the iconic Davanagere benne dosae.  What makes their rendition special is the adaptation of the classic dish to their own style. Watch the full video for a complete experience of this culinary delight."
@@ -12243,12 +12323,16 @@
         {
           "name": "Malleswaram Benne Masala Dosae",
           "summary": "A crispy, buttery dosa smeared with a spicy red chutney and filled with a potato and onion palya.",
-          "price": "Rs. 65"
+          "price": "Rs. 65",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Open Dosae",
           "summary": "A crispy, buttery dosa that is roasted twice and topped with a spicy chutney and a lentil-based powder.",
-          "price": "Rs. 65"
+          "price": "Rs. 65",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video is a food review of MALLESHWARAM DOSE CORNER in Bengaluru, India. The reviewer, Kripal Amanna, tries their famous Davanagere benne dosa, which is a crispy, buttery dosa smeared with a spicy red chutney and filled with a potato and onion palya. He also tries their open dosa, which is a crispy, buttery dosa that is roasted twice and topped with a spicy chutney and a lentil-based powder. Amanna describes the dosas as being delicious and highlights the unique spicy red chutney used in the benne dosa."
@@ -12292,12 +12376,16 @@
         {
           "name": "Samosa Chaat",
           "summary": "Crispy samosas served with flavorful chole, chutneys and spices.",
-          "price": null
+          "price": null,
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Kachori",
           "summary": null,
-          "price": null
+          "price": null,
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video features Sudha Chaats, a street food stall in Bengaluru, run by Jawahar Lal, who hails from Satna in Madhya Pradesh.  The highlight of Sudha Chaats is their khasta samosas and kachoris. The samosa chaat is made with crispy samosas, flavorful chole, and a variety of chutneys and spices. The khattas and the warmth of the spices create a delicious balance of flavors. What makes their samosa chaat unique is the texture of the chole, which is thin but thickens with the addition of the crispy and flavorful samosas."
@@ -12352,12 +12440,16 @@
         {
           "name": "Stuffed Crabs",
           "summary": "Stuffed crab served with fries, carrots, and coleslaw. While not overly strong in crab flavor, it offers a tasty bite with hints of crab and a salty edge. The cheese topping adds a gratinated touch",
-          "price": "Rs. 690 (usd 8.7)"
+          "price": "Rs. 690 (usd 8.7)",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Chicken Cafreal",
           "summary": "Chicken Cafreal served with fries. The dish features a well-balanced masala with a pleasant heat from green chilies, balanced by the tartness of palm vinegar. The coriander adds freshness, while ginger-garlic and onions provide pungency. The chicken is flavorful and cooked to perfection.",
-          "price": "Rs. 540 (usd 6.8)"
+          "price": "Rs. 540 (usd 6.8)",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "This video is a food review of Brittos, a popular beach restaurant in Baga, Goa.  The reviewer revisits the restaurant after 15 years and notes the significant changes, particularly the increase in size and crowds.  He tries the Stuffed Crabs and Chicken Cafreal. He finds the Stuffed Crabs to be tasty but not as crab-forward as he remembers. The Chicken Cafreal, however, is a hit, with a well-balanced masala and perfectly cooked chicken.  The reviewer concludes that while Brittos may have changed over the years, it's still a popular spot for those looking for a beachside dining experience in Goa.  Highlight: The reviewer particularly enjoys the Chicken Cafreal, praising its balanced flavors and the tenderness of the chicken"
@@ -12381,52 +12473,72 @@
         {
           "name": "Saru",
           "summary": "A South Indian style soup or stew",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Anna",
           "summary": "Rice, typically steamed or boiled",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Peanut Chutney",
           "summary": "A spicy and tangy condiment made with peanuts",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Sambar",
           "summary": "A lentil-based vegetable stew",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kumblakai Sambar",
           "summary": "Likely a regional variety of Sambar, potentially with ash gourd",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kula Kai Palya",
           "summary": "A dry or semi-dry vegetable side dish",
-          "price": []
+          "price": [],
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Highgriva Muddy",
           "summary": "Unclear, potentially a regional dish",
-          "price": []
+          "price": [],
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Paisam",
           "summary": "A sweet milk pudding, often flavored with cardamom or jaggery",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Bisi Bele Baath",
           "summary": "A flavorful rice dish cooked with lentils, vegetables, and spices",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Buttermilk",
           "summary": "A cool and refreshing yogurt-based drink",
-          "price": []
+          "price": [],
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video offers a glimpse into a sattvic meal experience at the Udupi Sri Krishna Mutt.  The prasadam, a meal blessed and offered to the deity, includes a variety of traditional dishes such as Saru, Anna, Peanut Chutney, Sambar, and more. The highlight of this experience is the sheer scale of generosity, with the kitchen serving approximately 10,000 people lunch and dinner daily, making it a unique and humbling experience."
@@ -12452,7 +12564,9 @@
         {
           "name": "Chicken Biryani",
           "summary": "A wholesome biryani with three or four pieces of chicken and an egg, sumptuous enough to feed two",
-          "price": "100"
+          "price": "100",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "This video features Babu Biryani, a home enterprise run by Latha, who carries forward her mother-in-law's legacy. They serve a delicious Chicken Biryani for just Rs. 100, enough to satisfy two people. The biryani is described as having flavorful, aromatic rice with well-cooked chicken, an egg, and a perfect blend of spices, including green chilies."
@@ -12582,7 +12696,9 @@
         {
           "name": "Misal",
           "summary": "A thick assemblage of moth bean (mudki) usal, rasa (gravy), and flavored oil (kat), garnished with fresh coconut shavings, coriander, onions, and farsan.",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "This video features a unique take on the traditional Maharashtrian Misal served at Gurudatta Bhavan in Hubli. Unlike the typical presentation with separate components, this version blends the moth bean usal, gravy, and flavored oil into a thick and flavorful mixture. The dish is garnished with fresh coconut, coriander, onions, and farsan, making it a self-contained delight.  The highlight of this Misal is its unique blend of textures and flavors, offering a distinct twist on the classic dish."
@@ -12607,22 +12723,30 @@
         {
           "name": "Misal",
           "summary": "A hearty and flavorful dish with a mix of textures and spices. It features matki (moth bean), semolina, onions, tomatoes, and a special blend of spices. To enhance the flavors, ask for their rasa (a flavorful gravy) on the side.",
-          "price": "Rs. 50"
+          "price": "Rs. 50",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Masala Khara",
           "summary": "A delightful medley of flavors and textures, this dish will tantalize your taste buds. It's a combination of chuda (beaten rice), mixture, onions, tomatoes, lime, sugar, and a hint of spice. The masala khara offers a perfect balance of sweetness, sourness, and crunch.",
-          "price": "Rs. 50"
+          "price": "Rs. 50",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Bread Toast",
           "summary": "This unique dish features thick bread slathered with ghee and topped with masala potato filling. Served with onion palya and chutney, it offers a blend of sweet, savory, and spicy flavors. While it might be an acquired taste, the bread toast is a local favorite.",
-          "price": "Rs. 45"
+          "price": "Rs. 45",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Bonda Soup",
           "summary": "A light and flavorful soup with a delicate blend of spices. It has a base of lentils and vegetables, enhanced with aromatic cumin, coconut, and a hint of green chili. This soup is a perfect example of how simple ingredients can create a delicious and comforting dish.",
-          "price": "Rs. 35"
+          "price": "Rs. 35",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video takes you on a culinary journey to Gurudatta Bhavan, a legendary vegetarian restaurant in Hubli, Karnataka, with a legacy spanning over six decades.  The restaurant is popular for its simple yet delicious evening snacks, many of which have been served since its inception in 1958.  The dishes, like Misal, Masala Khara, and Bread Toast, have a unique blend of flavors, drawing influences from neighboring regions like Maharashtra.   One of the highlights of Gurudatta Bhavan is its commitment to tradition, using time-tested recipes and simple ingredients to create dishes that have become local favorites over the years. The video emphasizes the importance of keeping an open mind when trying these unique dishes, as they represent a fusion of different culinary traditions.  "
@@ -12646,27 +12770,37 @@
         {
           "name": "Poori Kurma",
           "summary": "A popular breakfast dish",
-          "price": "Rs. 45"
+          "price": "Rs. 45",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Idli Vada",
           "summary": "A popular South Indian breakfast dish",
-          "price": "Rs. 42"
+          "price": "Rs. 42",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Upma",
           "summary": "A popular South Indian breakfast dish",
-          "price": "Rs. 27"
+          "price": "Rs. 27",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Vegetable Palav",
           "summary": "A popular South Indian rice dish",
-          "price": "Rs. 40"
+          "price": "Rs. 40",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Misal",
           "summary": "A popular dish available only for lunch",
-          "price": "Not Mentioned"
+          "price": "Not Mentioned",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Gurudatta Bhavan is a popular vegetarian restaurant in Hubli, Karnataka, serving Mangalorean and North Karnataka cuisine. Established in 1958, it's a family-run eatery popular among locals for breakfast, lunch, and dinner.  The restaurant is known for its tasty fare and quick service. Some of their must-try dishes include Puri Kurma, available only during breakfast, and Misal, available only during lunch. \n\n**Highlight:** What makes Gurudatta Bhavan unique is its blend of Mangalorean culinary style with the flavors of North Karnataka, creating a distinctive and delicious dining experience."
@@ -12692,37 +12826,51 @@
         {
           "name": "Trotter Soup",
           "summary": "A flavorful and spicy soup with a mild gelatinous flavor of meat, coriander, pepper, and garlic. It's perfect for a rainy day and is said to clear your sinuses.",
-          "price": "Rs. 20 (plain soup) / 100 (with trotters) "
+          "price": "Rs. 20 (plain soup) / 100 (with trotters) ",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Mutton Pulav",
           "summary": "A unique biryani where the rice is cooked separately in the mutton gravy, resulting in a savory and flavorful rice. The mutton is cooked to be moist and tender.",
-          "price": "Rs. 250"
+          "price": "Rs. 250",
+          "rating": 5.0,
+          "iconic": true
         },
         {
           "name": "Mutton Kheema",
           "summary": "A firmer kheema with a blend of red chili powder, turmeric, and roasted gram flour. Best enjoyed with their gravies and rice.",
-          "price": "Rs. 160"
+          "price": "Rs. 160",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Udaygiri",
           "summary": "Chicken cooked in a green Udaygiri masala with a toasty curry leaf flavor, green chili, and a hint of coriander. Served with rice, onion, and pudina chutney.",
-          "price": "Rs. 120"
+          "price": "Rs. 120",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Pepper Chicken",
           "summary": "Chicken cooked in a flavorful pepper gravy with a good balance of spices. Pairs well with their biryani rice.",
-          "price": "Rs. 120"
+          "price": "Rs. 120",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Fry",
           "summary": "Chicken fried with a well-rounded masala, featuring the warmth of Byadgi and Guntur chilies and a slight tartness from tomatoes.",
-          "price": "Rs. 120"
+          "price": "Rs. 120",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Kabab",
           "summary": "Moist and juicy chicken kabab cooked to perfection, offering a flavorful and satisfying dry option.",
-          "price": "Rs. 120"
+          "price": "Rs. 120",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video takes you on a culinary journey to SG Rao\u2019s Military Hotel in Bengaluru, where you can indulge in authentic Karnataka-Maratha cuisine. The highlight of this eatery is their unique Mutton Pulav, where the rice is cooked separately in mutton gravy, infusing it with rich flavors. The mutton is cooked to perfection - tender, moist, and packed with savory goodness. The video showcases a variety of other must-try dishes like Chicken Udaygiri, Pepper Chicken, Chicken Fry, Mutton Kheema, and Chicken Kabab, each offering distinct flavors and textures. The eatery's commitment to preserving culinary traditions is evident in every dish, making it a must-visit for anyone seeking an authentic taste of Bengaluru's military hotel legacy"
@@ -12775,12 +12923,16 @@
         {
           "name": "Masala Dosa",
           "summary": "A crispy dosa filled with a spiced potato mixture.",
-          "price": "Rs. 30"
+          "price": "Rs. 30",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "South Indian Thaali",
           "summary": "A sumptuous and diverse platter with various South Indian delicacies.",
-          "price": "Rs. 75"
+          "price": "Rs. 75",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "This video features Arogya Ahaara, a popular vegetarian eatery in South Bengaluru known for its tasty, affordable, and hygienic South Indian cuisine. The host highlights the restaurant's commitment to cleanliness and affordability, showcasing their delicious Masala Dosa and a satisfying South Indian Thali.  The unique aspect of Arogya Ahaara is its dedication to providing inexpensive yet delicious and hygienic vegetarian food, making it a popular choice for budget-conscious diners."
