@@ -30831,7 +30831,9 @@
                 {
                     "name": "Mylari Dosa",
                     "summary": "A famous woodfire-cooked dosa with a fragile, soft texture and a touch of crunch, filled with sagu and served with a dollop of butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "An iconic 85-year-old restaurant in Mysuru legendary for its soft, cloud-like Mylari Dosa made on woodfire and topped with fresh butter and sagu."
@@ -30856,7 +30858,9 @@
                 {
                     "name": "Mylari Dosa",
                     "summary": "Iconic, delicate dosa cooked over a wood fire with a soft, pillowy texture and crispy edges. It is stuffed with a unique vegetable sagu instead of potato masala and served with coconut chutney and fresh white butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Operating for over 80 years in Mysuru, Old Original Hotel Vinayaka Mylari is a legendary heritage eatery celebrated for its unique wood-fired soft and crispy dosas served with a special vegetable sagu and generous dollops of butter."
@@ -30884,7 +30888,9 @@
                 {
                     "name": "Crab Curry with Wild Betel Leaves",
                     "summary": "Plump morsels of crab meat cooked in a rich coconut milk curry paste with peppery wild betel leaves, served with bundles of vermicelli noodles.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Raya Restaurant is a famous dining spot in Phuket known for its classic Southern Thai seafood dishes. Its iconic Crab Curry is celebrated for its tender pre-peeled crab meat, aromatic coconut curry gravy, and perfect pairing with vermicelli noodles."
@@ -30909,12 +30915,16 @@
                 {
                     "name": "Crab Curry with Wild Betel Leaves",
                     "summary": "Traditional crab curry paired with wild betel leaves and small bundles of vermicelli noodles.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Pork Belly",
                     "summary": "Flavorful stewed pork belly served with rich sauce.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located in a century-old bungalow in Old Phuket Town, Raya is one of Phuket's most popular and historical restaurants. It is renowned for preserving traditional recipes and serving iconic Southern Thai delicacies."
@@ -30941,27 +30951,37 @@
                 {
                     "name": "Crab Curry with Wild Betel Leaves",
                     "summary": "Rich coconut milk yellow curry loaded with large plump nuggets of shelled crab meat and wild betel leaves, served alongside bundles of delicate vermicelli noodles.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Moo Hong (Braised Pork Belly)",
                     "summary": "Chinese-style slow-braised tender pork belly with star anise, soy sauce, and black pepper, featuring melt-in-the-mouth silky fat.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Stink Beans with Shrimp",
                     "summary": "Crunchy stink beans stir-fried with big sweet prawns, spicy curry paste, and rich shrimp paste.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Stir-Fried Melinjo Leaves with Egg",
                     "summary": "Classic Southern Thai dish of tender, juicy Melinjo leaves stir-fried simply with egg.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Coconut Milk Soup with Shrimp and Goose Tongue Leaves",
                     "summary": "A mild, comforting broth made with coconut milk, shallots, shrimp, and native goose tongue leaves.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Raya Restaurant is an iconic heritage dining destination housed in a century-old Sino-Portuguese bungalow in Old Phuket Town. Renowned for its rich tradition and consistency, it serves authentic family recipes reflecting a fusion of Southern Thai, Chinese, and Malay flavors, highlighted by its world-famous crab curry and braised pork belly."
@@ -30988,12 +31008,16 @@
                 {
                     "name": "Flat White",
                     "summary": "A milk-based espresso coffee option.",
-                    "price": ""
+                    "price": "",
+                    "rating": 3.5,
+                    "iconic": false
                 },
                 {
                     "name": "V60",
                     "summary": "A light, black pour-over sipping coffee with chocolatey and nutty flavor notes.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Minimal Coffee Roasters is a specialty coffee shop in Gokulam, Mysuru, that focuses almost exclusively on serious coffee brews alongside a few cookies. They offer a range of preparations including V60 pour-overs and flat whites in an aromatic, coffee-centric atmosphere."
@@ -31018,12 +31042,16 @@
                 {
                     "name": "Mylari Dosa",
                     "summary": "Iconic, delicate dosa cooked over woodfire that is both soft, pillowy and crisp at the edges, served with vegetable sagu inside and topped with a generous dollop of butter (Tupa).",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Sagu",
                     "summary": "A specialty non-potato vegetable sagu served as a filling inside the signature dosas.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Old Original Hotel Vinayaka Mylari is an iconic, 85-year-old heritage eatery in Mysuru renowned for its signature woodfire dosas served with fresh butter, distinct vegetable sagu, and coconut chutney."
@@ -31051,7 +31079,9 @@
                 {
                     "name": "Set Masala Dosa",
                     "summary": "Served in a set of two, roasted to a deep golden brown, smeared with spicy red chutney, and filled with potato palya. It is soft, pliable, and paired with thick gatti chutney.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Deepu Gaadi is a highly popular morning food truck in Mysuru, open for only three hours daily. Located near Kukkarahalli Lake, it is famous for serving delicious, traditional South Indian vegetarian tiffins, particularly its soft and flavorful Set Masala Dosa."
@@ -31076,7 +31106,9 @@
                 {
                     "name": "Mylari Dosa",
                     "summary": "A signature wood-fired dosa featuring a soft, pillowy texture with delicately crisp edges, served with a unique vegetable sagu inside and a dollop of fresh white butter on top.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "An iconic Mysuru culinary institution with over 80 years of history, Old Original Hotel Vinayaka Mylari is world-famous for its distinct, soft yet crisp wood-fired dosas served with white butter, coconut chutney, and a signature vegetable sagu."
@@ -31103,27 +31135,37 @@
                 {
                     "name": "Kesari Bath",
                     "summary": "Prepared with well-roasted rava, ghee, and peanuts, offering a sweet and aromatic flavor profile.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Ganji",
                     "summary": "A comforting rice dish cooked with coconut milk, served with spicy midi mavu (small mango) pickle.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Ragi Dosa",
                     "summary": "Crisp and soft ragi dosas cooked in ghee, served with a flavorful, spicy coconut chutney.",
-                    "price": "\u20b960"
+                    "price": "\u20b960",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Idli",
                     "summary": "Soft, fermented South Indian rice cakes served with homemade-style spicy chutney.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "100% Filter Coffee",
                     "summary": "A dark roast blend of Robusta and Arabica beans delivering a rich mouthfeel without chicory.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Caf\u00e9 CCBC (Chow Chow Bath Caf\u00e9) is a popular, welcoming tiffin spot in Mysuru known for its wholesome home-style South Indian breakfast fare served with exceptional warmth and hospitality by its owners."
@@ -31150,22 +31192,30 @@
                 {
                     "name": "Kesari Bath",
                     "summary": "Rich rava kesari bath cooked with well-roasted semolina, ghee, coconut milk, and peanuts.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Coconut Milk Ganji",
                     "summary": "Soul-comforting rice porridge cooked in coconut milk and ghee, served with spicy mango pickle.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Ragi Dosa",
                     "summary": "Crisp and soft ragi dosa roasted in ghee, served with home-style spicy chutney.",
-                    "price": "60 for two"
+                    "price": "60 for two",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "100% pure coffee with a full body, brewed from a dark roast blend of Robusta and Arabica beans.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Caf\u00e9 CCBC (Chow Chow Bath Caf\u00e9) is a popular local tiffin joint in Mysuru known for serving heartwarming, home-style South Indian breakfast dishes with exceptionally friendly and warm hospitality."
@@ -31192,27 +31242,37 @@
                 {
                     "name": "Kesari Bath",
                     "summary": "A rich semolina dish with well-roasted rava, coconut milk, ghee, and peanuts.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Coconut Milk Ganji",
                     "summary": "A comforting rice and coconut milk porridge served with spicy tender mango pickle.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Ragi Dosa",
                     "summary": "Crisp yet soft ragi crepes prepared with ghee, served as a pair with spicy coconut chutney.",
-                    "price": "\u20b960"
+                    "price": "\u20b960",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Idli",
                     "summary": "Soft fermented rice cakes served with a flavorful homemade coconut chutney.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "100% Filter Coffee",
                     "summary": "A rich, full-bodied dark roast coffee made using a blend of Robusta and Arabica beans without chicory.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Caf\u00e9 CCBC is a beloved vegetarian tiffin spot in Mysuru known for its homely, soothing South Indian breakfast options served with genuine warmth. Run by Mr. and Mrs. Murthy, it offers wholesome dishes like Kesari Bath, Ragi Dosa, Coconut Milk Ganji, and 100% pure filter coffee."
@@ -31240,17 +31300,23 @@
                 {
                     "name": "Lemon Drizzle Cake",
                     "summary": "Features a nice tartness and soft texture.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Banana Walnut and Date Cake",
                     "summary": "Rich and delicious cake made with banana, walnut, and a bit of date.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Malgudi Coffee",
                     "summary": "Decadent and freshly brewed coffee.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located in the historic Green Hotel (formerly Chittaranjan Palace) in Mysuru, The Malgudi Coffee Shop is a nostalgic cafe set in a quaint courtyard. It is a women-empowerment initiative where women bake all the fresh treats and brew the coffee."
@@ -31275,7 +31341,9 @@
                 {
                     "name": "Mylari Dosa",
                     "summary": "A iconic Woodfire dose that is delicate, soft, and pillowy with crisp edges, smeared with subtle vegetable sagu and topped with a dollop of fresh butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "An 85-year-old legendary eatery in Mysuru, legendary for its unique woodfire-cooked Mylari Dosa served with vegetable sagu, creamy fresh butter, and spicy coconut chutney."
@@ -31303,7 +31371,9 @@
                 {
                     "name": "Dry Gobi",
                     "summary": "Crispy cauliflower florets coated in a spicy gram flour, red chili, and secret spice blend paste, slow-cooked in oil.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Usman Dry Gobi is a highly popular street food stall in Mysuru, run by Zinu Abedin. It is renowned for its iconic cauliflower dry gobi, prepared using select snow-white cauliflower florets tossed in a flavorful masala paste and fried to crisp perfection."
@@ -31329,22 +31399,30 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "Tender and soft mutton pieces cooked with richly spiced basmati rice.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Biryani",
                     "summary": "Classic Andhra-style biryani cooked with fragrant basmati rice, tomatoes, and balanced spices, served on a banana leaf.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Spicy, flavorful mutton fry cooked with caramelized onions, cashews, and black pepper.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken 64",
                     "summary": "Crispy and crunchy fried chicken with a light starch coating and mild seasoning.",
-                    "price": ""
+                    "price": "",
+                    "rating": 3.5,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel RRR is a legendary 40+ year old Andhra culinary institution located at Gandhi Square in Mysuru. Highly popular among locals and tourists, it is famed for serving flavorful Andhra-style biryanis, spicy non-veg side dishes, and traditional meals on banana leaves."
@@ -31371,22 +31449,30 @@
                 {
                     "name": "Andhra Biryani",
                     "summary": "Flavorful rice served with extremely tender meat that effortlessly pulls apart.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken 65",
                     "summary": "Crispy and crunchy chicken starter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 3.5,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Richly spiced mutton dish packed with deep flavor from hard spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Chili Chicken",
                     "summary": "Flavorful chicken dish that is not overly spicy.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel RRR is a popular and long-standing Andhra restaurant located in Gandhi Square, Mysuru. It is best known for serving iconic, highly flavorful Andhra biryani along with soft mutton fry, crunchy chicken 65, and chili chicken."
@@ -31412,27 +31498,37 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "Flavorful Basmati rice biryani cooked with tender, soft mutton enriched with rich spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Biryani",
                     "summary": "Mildly spiced Basmati rice biryani cooked with seasoned chicken pieces.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Spicy mutton dish cooked with an onion-based masala, cashews, and black pepper.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Chilli Chicken",
                     "summary": "Classic Andhra-style chicken starter cooked with subtle spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken 64",
                     "summary": "Crispy and crunchy fried chicken coated in a light cornstarch batter with caramelized onions.",
-                    "price": ""
+                    "price": "",
+                    "rating": 3.5,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel RRR is an iconic, decades-old Andhra restaurant located at Gandhi Square in Mysuru, widely renowned for its signature biryanis and authentic Andhra-style non-vegetarian dishes served on banana leaves."
@@ -31459,7 +31555,9 @@
                 {
                     "name": "Mylari Dosa",
                     "summary": "Soft, pillowy, and delicately crisp dosa cooked over a wood fire, filled with vegetable sagu and topped with fresh white butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Old Original Hotel Vinayaka Mylari is an iconic, 80-year-old South Indian eatery in Mysuru renowned for its legendary wood-fired dosas served with a distinctive vegetable sagu and fresh homemade butter."
@@ -31488,17 +31586,23 @@
                 {
                     "name": "Banoffee Donut",
                     "summary": "A rich, buttery donut featuring ripe banana and bittersweet chocolate caramel ganache.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Prawn and Goat Cheese Bhajji Chili",
                     "summary": "A Goan-inspired dish with crunchy peppers, salty goat cheese, and prawns.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Pav Bhaji Ciabatta",
                     "summary": "Their most loved savory dish, combining classic Indian Pav Bhaji flavors with European ciabatta bread.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Founded by Dina Weber, SAPA Sourdough & Pastry is a popular European-style bakery housed in an old-world garden bungalow in Mysuru, famous for its artisanal breads, pastries, and fusion savory dishes."
@@ -31524,22 +31628,30 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "Fragrant Basmati rice cooked with tender, melt-in-the-mouth mutton pieces infused with rich fat and rounded spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Biryani",
                     "summary": "Mildly spiced biryani rice served with cooked chicken, featuring subtle tomato and onion flavors.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Tender pieces of mutton cooked in a rich, peppery onion and cashew-based masala.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken 64",
                     "summary": "Crispy chicken bites coated lightly in starch and fried with onions for a mild caramelized sweetness.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel RRR is a legendary Andhra restaurant in Mysuru established in 1982, renowned for serving flavorful mutton and chicken biryanis and spicy regional meat dishes on traditional banana leaves."
@@ -31567,22 +31679,30 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "Flavorful Andhra-style biryani made with soft, delicate mutton fat and basmati rice.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Biryani",
                     "summary": "Spiced chicken biryani cooked with tomatoes, onions, and flavorful basmati rice served on a banana leaf.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Tender mutton pieces tossed in an onion, cashew, and heavy black pepper spice mix.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken 64",
                     "summary": "Crispy, crunchy fried chicken cooked in a light cornstarch coating with caramelized onion sweetness.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel RRR is an iconic Andhra restaurant in Mysuru operating since 1982. It is renowned for its consistent quality, economical pricing, and traditional Andhra-style biryanis and spicy side dishes served on a banana leaf."
@@ -31610,22 +31730,30 @@
                 {
                     "name": "Mutton Biryani",
                     "summary": "Flavorful basmati rice biryani cooked with soft, tender mutton and balanced spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Biryani",
                     "summary": "Andhra-style chicken biryani featuring spiced basmati rice and tender chicken pieces.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Richly spiced mutton fry cooked with onions, cashews, and black pepper.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Chilli Chicken",
                     "summary": "Crispy chicken starters prepared with a light cornstarch coating and mild spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Established in 1982, Hotel RRR is an iconic Andhra restaurant in Mysuru renowned for its flavorful biryanis and spicy non-vegetarian meals served traditional banana leaves."
@@ -31672,32 +31800,44 @@
                 {
                     "name": "Pad Phet Deer",
                     "summary": "Stir-fried venison with spicy chili paste, green peppercorns, and tree basil.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Gang Som",
                     "summary": "Classic Southern Thai sour turmeric curry with tender coconut shoots and trevally fish.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Stir-Fried Goose Tongue Leaves",
                     "summary": "Crispy local greens stir-fried with dried shrimp and fresh garlic.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Split Gill Mushroom Curry",
                     "summary": "Flavorful curry made with meaty split gill mushrooms and fresh prawns.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Gang Prik",
                     "summary": "Fiery chili curry cooked with sandfish and clove/tree basil.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Black Ink Squid",
                     "summary": "Tender squid cooked in its dark ink with lemongrass, shallots, and squid eggs.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Krua Pailin is an authentic, non-touristy Southern Thai restaurant located in Kathu, Phuket. Highly recommended by Mark Wiens, it serves robust, spicy, and deeply flavorful regional dishes featuring local vegetables, fresh seafood, and game meats like deer."
@@ -31724,7 +31864,9 @@
                 {
                     "name": "Masala Dosa",
                     "summary": "A nostalgic, old-fashioned crisp masala dosa filled with flavorful potato palya, prepared without excess ghee or butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Hotel Karthik in Mangaluru serves authentic, nostalgic South Indian breakfast items, notably their classic crisp Masala Dosa served with flavorful palya minus the heavy use of ghee or butter."
@@ -31750,22 +31892,30 @@
                 {
                     "name": "Open Butter Masala Dosa",
                     "summary": "Soft and fluffy set-style dosa topped with spicy podi, potato palya, and a dollop of fresh butter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Plain Masala Dosae",
                     "summary": "Nostalgic old-school crisp masala dosa made without butter or ghee, filled with seasoned potato palya.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Ambode",
                     "summary": "Warm, savory fried lentil dumpling stuffed with caramelized onions, slivers of green chili, and fresh coconut.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Buns",
                     "summary": "Pillowy, soft, fermented Mangalore banana buns infused with prominent cumin flavor.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Karthik is a 30-year-old, low-profile vegetarian spot in Kottara, Mangaluru, known for serving timeless traditional Mangalorean breakfast items. Famous for its nostalgic plain masala dosa, butter-rich open masala dosa, fresh buns, ambode, and layered special coffee, it offers an authentic flavor of yesteryear."
@@ -31793,27 +31943,37 @@
                 {
                     "name": "Shrimp and Pork Gyoza",
                     "summary": "Pan-fried dumpling with a crispy bottom, filled with savory pork wrapped around sweet tender shrimp.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Moo Rice Dumpling",
                     "summary": "Super-sized rice dumpling packed with chunky sweet-smoky pork and a whole egg.",
-                    "price": "35 B"
+                    "price": "35 B",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Peanut and Sesame Rice Cake",
                     "summary": "Chewy, starchy rice flour snack filled with crunchy peanuts, sesame seeds, and jaggery.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Bacon Wrapped Enoki Mushroom",
                     "summary": "Crispy bacon wrapped around sweet enoki mushrooms, served with a fiery green chili sauce.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Grilled Fish Cake",
                     "summary": "Soft and herbaceous grilled fish cake stick packed with sweet and fresh basil flavor.",
-                    "price": "15 B"
+                    "price": "15 B",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "The Sunday Night Market (Lard Yai) on Thalang Road in Old Phuket Town is a bustling weekly street food haven offering a vast array of affordable, freshly made Thai street food, dumplings, seafood, grilled meats, and local desserts in a lively atmosphere."
@@ -31841,12 +32001,16 @@
                 {
                     "name": "Neer Dosa",
                     "summary": "Traditional soft rice crepe native to Udupi cuisine.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Dosa",
                     "summary": "Classic South Indian style dosa.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located on the Udupi-Agumbe highway in Dakshina Kannada, Hotel Sri Sathayanarayana is run by the passionate Mr. Anil Kumar Shenoy, serving authentic vegetarian local Udupi delicacies."
@@ -31873,12 +32037,16 @@
                 {
                     "name": "Neer Dosae with Joni Bella & Chutney",
                     "summary": "Light, delicate rice and coconut crepes served alongside a fiery coconut chutney and sweet, sticky Joni Bella (liquid jaggery).",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Mangalore Buns",
                     "summary": "Thick, soft, and hefty fried buns made from equal parts refined flour, wheat flour, and ripe banana.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Sri Sathyanarayana Seethanadi is a long-standing rustic eatery and home-run establishment located on the way to Agumbe. Operated by Mr. Anil Kumar Shenoy and his wife for nearly 50 years, it is beloved for its homely South Indian breakfast staples like delicate Neer Dosae served with Joni Bella, Mangalore Buns, and a variety of homemade cottage industry snacks to take home."
@@ -31907,32 +32075,44 @@
                 {
                     "name": "Pandi Curry",
                     "summary": "Classic traditional pork curry prepared with house-made spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Flavorful mutton fry packed with rich, aromatic spice masala.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Bamboo Fry",
                     "summary": "Traditional Coorg dish made with tender bamboo shoots.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Bamboo Curry",
                     "summary": "Coorg style home-cooked bamboo curry.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Baby Eggplant",
                     "summary": "Vegetarian dish loaded with flavors that rival non-veg specialties.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken Pepper Fry",
                     "summary": "Spicy and well-seasoned chicken pepper fry.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Coorg Cuisine is an iconic 21-year-old eatery in Madikeri offering authentic, home-cooked traditional Kodava food. It serves renowned regional non-vegetarian favorites like Pandi Curry and Mutton Fry, along with delicious vegetarian options like Bamboo Fry and Baby Eggplant."
@@ -31959,27 +32139,37 @@
                 {
                     "name": "Chicken Pepper Fry",
                     "summary": "Tender and moist chicken cooked in ghee with red chili, pepper, and fruity sourness from kachampuli.",
-                    "price": "Rs. 250"
+                    "price": "Rs. 250",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Fry",
                     "summary": "Soft and flavorful mutton pieces cooked in a dark, rich traditional karta masala.",
-                    "price": "Rs. 310"
+                    "price": "Rs. 310",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Pandi Curry",
                     "summary": "Classic Kodava pork curry infused with dark roasted karta masala, rendered pork fat, and tangy kachampuli.",
-                    "price": "Rs. 255"
+                    "price": "Rs. 255",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Baby Brinjal Fry",
                     "summary": "Deep-fried baby eggplants stuffed and tossed with onions and a rich, slightly sweet dark masala.",
-                    "price": "Rs. 175"
+                    "price": "Rs. 175",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Bamboo Shoot Curry",
                     "summary": "A gentle, coconut-based curry featuring tender and crunchy bamboo shoots.",
-                    "price": "Rs. 170"
+                    "price": "Rs. 170",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Coorg Cuisine is a 21-year-old family-run eatery in Madikeri started by Mr. Girish and Mrs. Pushpa. They serve authentic, home-cooked traditional Kodava delicacies cooked downstairs in their house. While famous for pork (Pandi Curry) and mutton dishes, they also serve exceptional vegetarian options like stuffed baby brinjal fry and tender bamboo shoot curry."
@@ -32006,7 +32196,9 @@
                 {
                     "name": "Regular Gudbud",
                     "summary": "A popular classic Udupi dessert featuring layers of vanilla, strawberry, and other ice cream scoops combined with seven fresh fruits, homemade jelly, toasted cashews, raisins, and rose syrup.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Cream Bowl in Udupi is famous for serving traditional Udupi Gudbud ice cream prepared with layered ice cream scoops, fresh fruits, house-made jelly, toasted nuts, and rose syrup."
@@ -32031,12 +32223,16 @@
                 {
                     "name": "Gudbud",
                     "summary": "A classic South Kanara ice cream sundae layered with vanilla ice cream, fresh fruit salad, strawberry ice cream, homemade jelly, toasted cashews, raisins, and kesar ice cream drizzled with rose syrup.",
-                    "price": "Rs. 120"
+                    "price": "Rs. 120",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Special Gudbud",
                     "summary": "An extra-rich ice cream sundae featuring Arabian Delight (date-based) ice cream, mixed fresh fruits, strawberry ice cream, jellies, toasted almonds, and rich Shahi Nut ice cream.",
-                    "price": "Rs. 155"
+                    "price": "Rs. 155",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Cream Bowl is an ice cream parlour in Udupi known for its indulgent South Kanara style Gudbud sundaes created using Ideal Ice Creams. The classic Gudbud provides a delightful balance of fresh fruits, jellies, nuts, and creamy ice cream, while the Special Gudbud is an ultra-rich option with date and nut-based ice cream layers."
@@ -32064,7 +32260,9 @@
                 {
                     "name": "Biscuit Vada (Ambode)",
                     "summary": "Crispy and crunchy on the outside, soft and porous inside with flecks of green chili, paired wonderfully with chutney.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Vanishree in Udupi offers scrumptious Biscuit Vada (Ambode) that is freshly fried, perfectly crunchy on the exterior, soft on the interior, and served with chutney."
@@ -32090,7 +32288,9 @@
                 {
                     "name": "Jackfruit Mulka",
                     "summary": "A popular crunchy sweet snack made from jackfruit, featuring a porous interior with rich, aromatic sweet jackfruit flavor.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Hotel Vanishree in Udupi is a famous vegetarian spot celebrated for its deliciously addictive Jackfruit Mulka, attracting visitors with its captivating aroma and traditional local flavors."
@@ -32116,27 +32316,37 @@
                 {
                     "name": "Jackfruit Mulaka",
                     "summary": "Seasonal deep-fried sweet fritters made of jackfruit, Dosa rice, jaggery, and coconut; crunchy on the outside and rich in jackfruit flavor.",
-                    "price": "Rs. 30"
+                    "price": "Rs. 30",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Idli Sambar Chutney",
                     "summary": "Soft, old-fashioned idlis served with a comforting brinjal-infused vegetable sambar and tangy green chili coconut chutney.",
-                    "price": "Rs. 10"
+                    "price": "Rs. 10",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Biscuit Ambode",
                     "summary": "Crispy and porous lentil fritters deep-fried in coconut oil with green chili flakes.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mangalore Buns",
                     "summary": "Soft, fluffy fermented sweet banana buns served with coconut chutney to balance the sweetness.",
-                    "price": "Rs. 30"
+                    "price": "Rs. 30",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Sajjige Bajil (Avalakki Uppittu)",
                     "summary": "A signature local combination of spiced beaten rice (avalakki) tossed in Rasam powder and coconut, paired with upma (uppittu).",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Vanishree is a 30-year-old hidden home eatery in Udupi run single-handedly in the kitchen by Mrs. Sanjeevini Bhat, who wakes up at 3:30 AM to serve one of the earliest breakfasts in town starting at 6:15 AM. It offers modest, extremely affordable, and authentic homemade South Indian vegetarian food with seasonal specials like Jackfruit Mulaka."
@@ -32165,32 +32375,44 @@
                 {
                     "name": "Smoked Pork (Onak Erachi) Curry",
                     "summary": "10/10 rated cured smoked pork curry cooked with toasted spices, coconut, and kachampuli, delivering a rich, bacony, and deeply smoky flavor.",
-                    "price": "Rs. 415"
+                    "price": "Rs. 415",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mango Curry",
                     "summary": "10/10 rated seasonal ripe wild mango curry prepared with dark jaggery syrup and spices, traditionally enjoyed mixed with rice and curd.",
-                    "price": "Rs. 300"
+                    "price": "Rs. 300",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Adivasi Pork",
                     "summary": "Tribal-style skewered pork grilled over open heat, charred in its own fat and seasoned with kandari chilies and kachampuli.",
-                    "price": "Rs. 425"
+                    "price": "Rs. 425",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Bamboo Pork Fry",
                     "summary": "Tender bamboo shoot cooked alongside pork fat and meat, giving it a distinctive crunch and savory depth.",
-                    "price": "Rs. 440"
+                    "price": "Rs. 440",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Jackfruit Fry",
                     "summary": "Tender jackfruit (chak paa) stir-fried with garlic and souring spices.",
-                    "price": "Rs. 240"
+                    "price": "Rs. 240",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Coffee Souffle",
                     "summary": "A light and refreshing dessert showcasing local Coorg coffee flavors.",
-                    "price": "Rs. 130"
+                    "price": "Rs. 130",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Helmed by Rajesh Achiah ('Pape') and his wife Tanuja in Gonikoppal, Cuisine Papera is both a restaurant and a cultural doorway to traditional Kodava heritage, featuring a museum-like display of local antiques. The eatery serves authentic Coorg specialties including smoked pork, tribal adivasi pork, tender bamboo fry, wild mango curry, and traditional akki oti."
@@ -32218,17 +32440,23 @@
                 {
                     "name": "Masala Dosae Set",
                     "summary": "Crisp yet soft wood-fired set masala dosa cooked with butter and a subtle smear of potato palya, served with minty chutney.",
-                    "price": "Rs. 60"
+                    "price": "Rs. 60",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Jeera Khali Dosae Set",
                     "summary": "A unique wood-fired dosa speckled with aromatic roasted cumin seeds, providing a distinct crunch and strong cumin flavor.",
-                    "price": "Rs. 60"
+                    "price": "Rs. 60",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Coffee",
                     "summary": "A strong and perfectly sweetened South Indian filter coffee served hot.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Sabari Prasad, established nearly 70 years ago originally as Mangalore Cafe, is a rustic vegetarian stopover in Hunsur town on the way to Coorg. Renowned for its wood-fired dosa tava, the eatery serves signature butter set masala dosae, a unique roasted jeera dosae, along with complimentary uppittu and sheera, ending with a strong, satisfying cup of coffee."
@@ -32254,27 +32482,37 @@
                 {
                     "name": "Peppi Lemon Soup",
                     "summary": "A spritely and flavorful soup that gives a lively greeting to the palate.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Stir Fried Mushroom with Chili Pepper and Salt",
                     "summary": "Well-seasoned mushrooms where the flavors penetrate all the way to the core.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Stir Fried Chicken with Greens",
                     "summary": "Features crunchy, perfectly cooked vegetables with a nutty hint of white sesame.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Noodles with Butter Chicken in Sweet Chili Pickle Sauce",
                     "summary": "Noodles generously coated in a rich sweet chili pickle sauce with tender butter chicken.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Fried Rice",
                     "summary": "Light fried rice tossed with delicate, lacy slivers of egg.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "My Little China in Kothanur, Bengaluru, is a hidden eatery run by two brothers with four decades of experience working in top Chinese restaurants. They offer a range of well-executed Chinese dishes featuring fresh, crunchy vegetables, flavorful soups, and light fried rice."
@@ -32298,27 +32536,37 @@
                 {
                     "name": "Lemon Coriander Soup",
                     "summary": "A spicy and peppy soup packed with fresh lemon and coriander flavors.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken with Stir Fried Vegetables",
                     "summary": "Beautifully cooked chicken served with stir-fried crisp vegetables.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mushroom in Chili Pepper Salt",
                     "summary": "Crispy mushroom seasoned with chili pepper and salt.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Butter Garlic Noodles with Basil",
                     "summary": "Flavorful noodles tossed in butter, garlic, and aromatic basil.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Sweet Chili Chicken",
                     "summary": "Delicious chicken rendered in a sweet and spicy chili sauce.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "My Little China is a quaint Chinese restaurant hidden in Kothanur, Bengaluru. It offers a variety of well-prepared Chinese dishes ranging from flavorful soups and starters like mushroom in chili pepper salt to tasty main courses like butter garlic basil noodles and sweet chili chicken."
