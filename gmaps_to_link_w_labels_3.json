@@ -29309,12 +29309,16 @@
                 {
                     "name": "PATTHAR GOSH",
                     "summary": "Chunks of meat cooked on a polished stone have a meaty bite.",
-                    "price": "Rs100"
+                    "price": "Rs100",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "SEEKH KEBAB",
                     "summary": "The meat is tasty and smokey",
-                    "price": "Rs100"
+                    "price": "Rs100",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Food Lovers\u2019 Editor, Kripal Amanna and Mr Aslam Gafoor explore the Ramadan food scene on Mosque Road, Bangalore. They start their food trail at Royal Shadi biryani, where they try the Patthar Gosht and Seekh Kebabs.  The Patthar Gosht, with its unique cooking style, is a must-try for meat lovers"
@@ -29341,12 +29345,16 @@
                 {
                     "name": "HARIRA",
                     "summary": "Milk cooked with spices, dry fruits and nuts makes this a very comforting and nutritious drink.",
-                    "price": "Rs 15"
+                    "price": "Rs 15",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "SULAIMANI CHAI ",
                     "summary": "just what one needs to end a food trail here. the lemony-minty sweet tea refreshes and energizes!",
-                    "price": "Rs 10"
+                    "price": "Rs 10",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ]
         }
@@ -29372,22 +29380,30 @@
                 {
                     "name": "MUTTON KHEEMA MINI SAMOSA",
                     "summary": "Thin skin fried to a crisp with a moist kheema filling",
-                    "price": 480
+                    "price": 480,
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "BRAIN PUFF",
                     "summary": "Piping hot, flaky puff stuffed with a custardy mutton brain that dissolves in your mouth",
-                    "price": 35
+                    "price": 35,
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "KHEEMA NAAN",
                     "summary": "Prominent taste of onions and a meaty savouriness makes the kheema naan a tasty, filling indulgence",
-                    "price": 120
+                    "price": 120,
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "KHOVA NAAN",
                     "summary": "The filling of the khova or reduced milk solids shine in this dessert puff that isn\u2019t overly sweet",
-                    "price": 100
+                    "price": 100,
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "This video is about a food trail in Frazer Town, Bangalore, during Ramadan. The video features Albert Bakery, known for its delicious non-vegetarian fare, especially their Mutton Kheema Mini Samosas."
@@ -29414,22 +29430,30 @@
                 {
                     "name": "MUTTON KHEEMA MINI SAMOSA",
                     "summary": "Thin skin fried to a crisp with a moist kheema filling",
-                    "price": "480"
+                    "price": "480",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "BRAIN PUFF",
                     "summary": "Piping hot, flaky puff stuffed with a custardy mutton brain that dissolves in your mouth",
-                    "price": "35"
+                    "price": "35",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "KHEEMA NAAN",
                     "summary": "Prominent taste of onions and a meaty savouriness makes the kheema naan a tasty, filling indulgence",
-                    "price": "120"
+                    "price": "120",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "KHOVA NAAN",
                     "summary": "The filling of the khova or reduced milk solids shine in this dessert puff that isnt overly sweet",
-                    "price": "100"
+                    "price": "100",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Albert Bakery is a must-visit for its delicious non-vegetarian fare, particularly their Mutton Kheema Mini Samosas, known for their crispy exterior and moist filling. Other highlights include the Brain Puff, a flaky pastry filled with savory mutton brain, and the flavorful Kheema Naan. The bakery also offers a delightful Khova Naan, a sweet treat filled with reduced milk solids, perfect for those with a sweet tooth."
@@ -29457,17 +29481,23 @@
                 {
                     "name": "Mutton Meal",
                     "summary": "A delicious thali of Mudde/ Rice/ Chapathi served with Mutton Chops, Mutton Korma, Egg, Rasam and Butter Milk",
-                    "price": "240"
+                    "price": "240",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Chops",
                     "summary": "A spirited naati style curry made in a delicious green masala. The mutton is melt-in-the-mouth and flavoured with cardamom, coriander and green chilli.",
-                    "price": null
+                    "price": null,
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Pepper Dry",
                     "summary": "The roast and the pepperiness is what makes this dish shine. Mutton is braised well with a crisp outside and juicy, soft inside. The dish to order here!",
-                    "price": "160"
+                    "price": "160",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Murli Miltry Hotel, located on Bellur Cross, Bangalore-Mangalore highway, is a must-visit for non-vegetarian lovers. This episode of Gourmet On The Road features Food Lovers\u2019 Editor, Kripal Amanna, who orders a full Mutton Thali, Mutton Chops, Mutton Kurma, and a naati-style Mutton Biryani. The highlight of the meal is the Mutton Pepper Dry, a dish with perfectly cooked mutton that is crispy on the outside and juicy on the inside."
@@ -29493,27 +29523,37 @@
                 {
                     "name": "Filter Coffee",
                     "summary": "Fresh decoction, strong and does the work.",
-                    "price": "Rs. 35"
+                    "price": "Rs. 35",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Idli Vada",
                     "summary": "Crunchiest vadas, perfect in each bite! Idlis are light and fluffy. This dish is served with a rich coconut chutney and tasty sambar.",
-                    "price": "Rs. 80"
+                    "price": "Rs. 80",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Benne Masala Dosa",
                     "summary": "Buttery goodness! Crispy yet light and fluffy",
-                    "price": "Rs 100"
+                    "price": "Rs 100",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Set Dosa",
                     "summary": "Fluffy, almost spongy served with a sagu mom would approve of!",
-                    "price": "Rs. 80"
+                    "price": "Rs. 80",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Kesari Bath",
                     "summary": "A must try dish at mayura. Sweet, crunchy and the tart edge makes this kesari bath stand apart!",
-                    "price": "Rs. 45"
+                    "price": "Rs. 45",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Hotel Mayura Veg, located on the Bangalore-Mangalore highway at Bellur Cross, is your go-to spot for a delightful South Indian breakfast.  This episode of Gourmet On The Road features their highly recommended masala dosa, idli vada, and kesari bath.  Food Lovers\u2019 Editor, Kripal Amanna, raves about the crunchy vadas, light and fluffy idlis, and the buttery goodness of the benne masala dosa.  What sets this place apart is the Kesari Bath - a sweet, crunchy treat with a unique tart edge. Hotel Mayura Veg - the perfect place to satisfy your South Indian breakfast cravings!"
@@ -29541,12 +29581,16 @@
                 {
                     "name": "Seekh Kebab",
                     "summary": "A popular street food item, made with minced meat and spices",
-                    "price": null
+                    "price": null,
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Paya Boti Biryani",
                     "summary": "A flavorful rice dish made with tender meat and aromatic spices",
-                    "price": null
+                    "price": null,
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "This video explores the vibrant street food scene at Shivajinagar, Bengaluru, known for its non-vegetarian delicacies. The highlight of this place is its variety of offerings, from paya soup and boti to seekh kebabs and biryani, all available till 2 am."
@@ -29574,12 +29618,16 @@
                 {
                     "name": "Masala Dosae",
                     "summary": "Crispy and light masala dosa prepared using organic ingredients following sattvic cooking principles.",
-                    "price": "Rs. 75"
+                    "price": "Rs. 75",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "South Indian Mini Meals",
                     "summary": "A delicious, nutritious, and wholesome vegetarian South Indian thali meal.",
-                    "price": "Rs. 150"
+                    "price": "Rs. 150",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Satkriti Sattvik in Jayanagar, Bengaluru, was started by couple Ramya Raghunath and Raghunath Srivatsa to share the benefits of organic, sattvic food. The restaurant serves healthy, light, and delicious South Indian vegetarian dishes prepared without compromise on flavor."
@@ -29607,12 +29655,16 @@
                 {
                     "name": "Chicken Biryani",
                     "summary": "Prepared in kacchi akhni style where twice-marinated moist chicken is layered with rice and cooked on dum, balanced with fried onions (brista) and a subtle 52-spice blend.",
-                    "price": "Rs. 180"
+                    "price": "Rs. 180",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Biryani",
                     "summary": "Belgaum-style mutton biryani made using tender sheep meat double-marinated with yogurt, spices, and brista, layered with a combination of local short-grain and basmati rice.",
-                    "price": "Rs. 240"
+                    "price": "Rs. 240",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Niyaaz Restaurant is an iconic eatery in Belagavi famous for its distinctive local kacchi akhni biryanis perfected over 30 years. Using a blend of 52 spices, fried onions (brista), and a mixture of local short-grain and long-grain basmati rice, their biryanis are known for their subtle, gentle spicing and lingering flavor profile."
@@ -29640,17 +29692,23 @@
                 {
                     "name": "Kozhikode Chicken Biryani",
                     "summary": "Iconic Malabar style chicken biryani cooked with flavorful kaima rice and fragrant spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Biryani",
                     "summary": "Rich, tender mutton biryani slow-cooked with aromatic Kerala spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Fish Fry",
                     "summary": "Fresh fish marinated in signature Kerala spices and fried to perfection.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Paragon Restaurant is Kerala's most iconic eatery, legendary for its authentic Kozhikode biryanis, seafood delicacies, and traditional Malabar feast."
@@ -29678,7 +29736,9 @@
                 {
                     "name": "Kozhikode Chicken Biryani",
                     "summary": "Famous and authentic Malabar style chicken biryani served at Kerala's iconic eatery.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Featured in Calicut's top food trail, Paragon Restaurant is arguably Kerala's most popular and iconic restaurant, celebrated for its legendary Kozhikode chicken biryani, seafood, and rich Malabar heritage dishes."
@@ -29707,7 +29767,9 @@
                 {
                     "name": "Kozhikode Chicken Biryani",
                     "summary": "Iconic Kozhikode style chicken biryani prepared with fragrant rice and signature Malabar spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Paragon Restaurant in Kozhikode is widely celebrated as Kerala's most iconic eatery, renowned for its legendary Malabar dishes and authentic Kozhikode chicken biryani."
@@ -29734,32 +29796,44 @@
                 {
                     "name": "Fish Fry",
                     "summary": "A thin slice of fish, napped in a sprightly masala and fried crisp around the edges.",
-                    "price": "Rs. 370"
+                    "price": "Rs. 370",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chilli Chicken",
                     "summary": "Rich in green chilli and pepper with an addictive spice hit and juicy chicken.",
-                    "price": "Rs. 270"
+                    "price": "Rs. 270",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Pepper Fry",
                     "summary": "Soft and tender mutton draped in a rich pepper-onion masala.",
-                    "price": "Rs. 350"
+                    "price": "Rs. 350",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Guntur Chicken",
                     "summary": "Featues spicy Guntur chillies balanced with creamy coconut and tomatoes.",
-                    "price": "Rs. 305"
+                    "price": "Rs. 305",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Jeera Rice Biryani",
                     "summary": "Bengaluru dhonne style biryani made with short-grained seeraga samba rice and tender mutton.",
-                    "price": "Rs. 295"
+                    "price": "Rs. 295",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken Biryani",
                     "summary": "Traditional Nellore-style biryani made with basmati rice, subtle pineapple acidity, and warming spices.",
-                    "price": "Rs. 260"
+                    "price": "Rs. 260",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Bheema's is a renowned Bengaluru lunch spot famous for its spicy and authentic Andhra non-vegetarian feast. Their iconic Nellore-style Chicken Biryani and flavorful Mutton Pepper Fry stand out as must-try dishes."
@@ -29786,17 +29860,23 @@
                 {
                     "name": "Benne Masala Dosa",
                     "summary": "Thick yet crisp dosa roasted with oodles of ghee, served with fresh chutney and spicy ghatti chutney.",
-                    "price": "Rs 52"
+                    "price": "Rs 52",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Set Dosa",
                     "summary": "Fluffy yet crisp set dosa served with a unique saagu loaded with seasonal vegetables.",
-                    "price": "Rs 47"
+                    "price": "Rs 47",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Goli Bajji",
                     "summary": "Crisp and stretchy on the outside, soft and porous on the inside; a quintessential tea-time snack.",
-                    "price": "Rs 32"
+                    "price": "Rs 32",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Central Tiffin Room (Shri Sagar) in Malleshwaram is a legendary South Indian vegetarian establishment with a loyal fan base, world-famous for its perfectly ghee-roasted Benne Masala Dosa and fluffy Set Dosa."
@@ -29824,22 +29904,30 @@
                 {
                     "name": "Chicken and Cheese Omelette",
                     "summary": "Loaded omelette made with marinated chicken, crunchy fresh veggies, gooey cheese, and a punch of chili seasoning.",
-                    "price": "Rs 150"
+                    "price": "Rs 150",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Pepper Prawn Omelette",
                     "summary": "Made using desi eggs, freshly ground spices, herbs, and torched sweet fresh prawns cooked to perfection.",
-                    "price": "Rs 200"
+                    "price": "Rs 200",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Goat Brain Omelette",
                     "summary": "Luscious, creamy, custardy goat brain cooked with rich heavy masalas paired with a fluffy egg base.",
-                    "price": "Rs 200"
+                    "price": "Rs 200",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Pineapple And Cheese Omelette",
                     "summary": "Unusual savory fruit omelette featuring caramelized pineapple tossed with garlic and chili, torched with melted cheese.",
-                    "price": "Rs 130"
+                    "price": "Rs 130",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Egg Factor is a unique street kiosk in Bengaluru's HSR Layout run by ex-cruise line chef Kumar, who elevates humble eggs into gourmet street-style omelettes. The menu offers creative fusion options featuring marinated meats, seafood, goat brain, and caramelized fruits cooked with fresh herbs and hand-ground spices."
@@ -29867,22 +29955,30 @@
                 {
                     "name": "Mutton Chops",
                     "summary": "Meaty melt-in-your-mouth, slightly tangy marinade cooked to perfection.",
-                    "price": "Rs 300"
+                    "price": "Rs 300",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Shahi Tukda",
                     "summary": "Fried bread soaked in condensed milk and topped with nuts.",
-                    "price": "Rs 60"
+                    "price": "Rs 60",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Baida Roti",
                     "summary": "Greasy and delicious roti fried crisp, stuffed with a mixture of eggs, kheema, and onions.",
-                    "price": "Rs 100"
+                    "price": "Rs 100",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken Chops",
                     "summary": "Chicken breast marinated with a distinct masala and grilled perfectly to keep moisture intact.",
-                    "price": "Rs 200"
+                    "price": "Rs 200",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Charminar Kebab Paradise is a popular eatery on the Mosque Road Ramadan food trail in Frazer Town, Bangalore. Known for its rich meat dishes, succulent grilled chicken and mutton chops, crispy baida roti, and traditional sweet treats like shahi tukda."
@@ -29912,32 +30008,44 @@
                 {
                     "name": "Mutton Kheema Mini Samosa",
                     "summary": "Crispy thin-skinned samosa packed with a delicious, moist mutton kheema filling.",
-                    "price": "Rs 480 per kg"
+                    "price": "Rs 480 per kg",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Brain Puff",
                     "summary": "Piping hot and flaky puff pastry stuffed with melt-in-the-mouth custardy mutton brain.",
-                    "price": "Rs 35"
+                    "price": "Rs 35",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Hyderabadi Mutton Haleem",
                     "summary": "A rich, velvety, and gooey meat dish crowned with fried onions, fresh mint, and lemon juice.",
-                    "price": "Rs 250"
+                    "price": "Rs 250",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Nalli Nihari",
                     "summary": "A slow-cooked, deeply flavorful and rich mutton stew with tender meat.",
-                    "price": "Rs 350"
+                    "price": "Rs 350",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Paya With Naan",
                     "summary": "Warm, gelatinous, and nourishing lamb trotter stew served steaming hot alongside naan.",
-                    "price": "Rs 150"
+                    "price": "Rs 150",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Karachi Naan",
                     "summary": "Light and dry naan perfect for soaking up rich gravies.",
-                    "price": "Rs 45 for 2"
+                    "price": "Rs 45 for 2",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "A festive Ramadan food trail through Frazer Town's famous Mosque Road in Bangalore, reviewing iconic delicacies across Albert Bakery, Pista House, and Karama Restaurant, ranging from crisp mutton kheema samosas and brain puffs to Hyderabadi mutton haleem and slow-cooked nalli nihari."
@@ -29966,27 +30074,37 @@
                 {
                     "name": "Mutton Kheema Mini Samosa",
                     "summary": "A specialty with thin, crisp skin fried to perfection with a moist, delicious kheema filling.",
-                    "price": "Rs 480 per kg"
+                    "price": "Rs 480 per kg",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Brain Puff",
                     "summary": "Piping hot, flaky puff stuffed with a custardy mutton brain filling that melts in your mouth.",
-                    "price": "Rs 35"
+                    "price": "Rs 35",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Hyderabadi Mutton Haleem",
                     "summary": "Velvety, gooey, wholesome haleem topped with fried onions, mint, and a twang of fresh lemon juice.",
-                    "price": "Rs 250"
+                    "price": "Rs 250",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Nalli Nihari",
                     "summary": "Slow-cooked, rich, and superbly flavorful mutton nihari gravy cooked for hours to intensify the taste.",
-                    "price": "Rs 350"
+                    "price": "Rs 350",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Paya with Naan",
                     "summary": "Gelatinous, warm, nourishing stew made with lamb trotters, best paired piping hot with naan.",
-                    "price": "Rs 150"
+                    "price": "Rs 150",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "A culinary exploration of Bangalore's famous Mosque Road in Frazer Town during Ramadan, reviewing iconic dishes from Albert Bakery (Mutton Kheema Samosas and Brain Puffs), Pista House (Hyderabadi Mutton Haleem), and Karama Restaurant (Nalli Nihari and Paya with Karachi Naan)."
@@ -30014,7 +30132,9 @@
                 {
                     "name": "Masala Dosa",
                     "summary": "A famous crisp, buttery masala dosa cooked with butter that tastes like a crisp buttery cracker.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Guru Canteen in Halady, Karnataka, is renowned for its iconic, crisp, and buttery Masala Dosa, attracting food lovers from across long distances."
@@ -30039,22 +30159,30 @@
                 {
                     "name": "Benne Masala Dosae",
                     "summary": "Decadent, crisp, cracker-like dosa liberally smeared with ghee, butter, and garlic-spiced potato masala, served with extra butter on top.",
-                    "price": "Rs. 60"
+                    "price": "Rs. 60",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Plain Khali Dosae",
                     "summary": "Crispy, paper-thin dosa made with local coconut oil, served with a spicy green chili coconut chutney.",
-                    "price": "Rs. 30 for two"
+                    "price": "Rs. 30 for two",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Sajjige Vade",
                     "summary": "Traditional South Indian fried savory snack made alongside dosas.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Coffee",
                     "summary": "Rich South Indian filter coffee brewed with a 30% chicory blend.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Guru Canteen is a famous roadside eatery in Halady, Kundapur, run by Mr. Subramanya Holla and his family for over 43 years. Open for just a few hours every evening, it draws crowds from far away for its iconic, intensely rich, and crunchy Benne Masala Dosae roasted meticulously with ghee and butter."
@@ -35133,32 +35261,44 @@
                 {
                     "name": "Silver Fish Curry",
                     "summary": "Creamy, mildest, and standout fish curry dish of the meal.",
-                    "price": "Rs. 160"
+                    "price": "Rs. 160",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Marvai Sukka",
                     "summary": "Flavorful clam sukka prepared with rich coastal spices.",
-                    "price": "Rs. 150"
+                    "price": "Rs. 150",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Disco Masala Fish Fry",
                     "summary": "Fiery and flavorful fish fry made as per fresh daily catch.",
-                    "price": "Rs. 160"
+                    "price": "Rs. 160",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Prawn Ghee Roast",
                     "summary": "A unique coastal take on rich prawn ghee roast.",
-                    "price": "Rs. 400"
+                    "price": "Rs. 400",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken Sukka",
                     "summary": "Satisfying chicken sukka prepared with a local Chikmagalur twist.",
-                    "price": "Rs. 160"
+                    "price": "Rs. 160",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mackerel Pullimunchi",
                     "summary": "Tangy and spicy coastal mackerel curry dish.",
-                    "price": "Rs. 130"
+                    "price": "Rs. 130",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Sea Spice in Chikmagalur brings coastal seafood flavors from Udupi, Mangalore, and Kundapura inland. Run by young entrepreneurs sourcing fresh daily catch from the coast, the food combines classic coastal recipes with a spicy local twist at honest, affordable prices."
@@ -35186,27 +35326,37 @@
                 {
                     "name": "Nati Koli Cutlet",
                     "summary": "A tasty and unique local specialty cutlet made with country chicken.",
-                    "price": "Rs. 230"
+                    "price": "Rs. 230",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Pour Over Coffees",
                     "summary": "Phenomenal single-origin brew made from organic coffee beans sourced from Chikmagalur.",
-                    "price": "Rs. 250"
+                    "price": "Rs. 250",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Almond Pudding",
                     "summary": "A heavenly, delicious homemade almond milk dessert.",
-                    "price": "Rs. 170"
+                    "price": "Rs. 170",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "A classic, comforting, and well-brewed South Indian filter coffee.",
-                    "price": "Rs. 95"
+                    "price": "Rs. 95",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Sweet Potato & Foxtail Millet Tikki",
                     "summary": "A light and healthy savory tikki made with sweet potato and foxtail millet.",
-                    "price": "Rs. 140"
+                    "price": "Rs. 140",
+                    "rating": 3.5,
+                    "iconic": false
                 }
             ],
             "summary": "VUI Coffee Roasters in Bogadi, Mysuru, is a cheerful, warm, and sustainable cafe offering single-origin coffees sourced from Chikmagalur. Founded by a passionate team, it pairs artisanal coffee brews with fresh, thoughtful dishes like Nati Koli cutlets and house-made desserts."
@@ -35233,7 +35383,9 @@
                 {
                     "name": "Meticulous Coffee",
                     "summary": "Carefully brewed local coffee served at a shipping container cafe.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "Motherland Coffee Club is a highway caf\u00e9 in Chikmagalur, started inside a shipping container during the pandemic by owner Darshan. It offers meticulously prepared coffee as a heartfelt tribute to mothers."
@@ -35301,12 +35453,16 @@
                 {
                     "name": "Onion Dosae",
                     "summary": "Crispy signature dosa topped with onions, rated 10/10.",
-                    "price": "Rs. 80"
+                    "price": "Rs. 80",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Ghee Masala Dosae",
                     "summary": "Signature dosa prepared with generous amounts of ghee and spiced potato filling, rated 9/10.",
-                    "price": "Rs. 70"
+                    "price": "Rs. 70",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Established in 1948, Kalyan Bhavan is a iconic, family-run eatery in Somwarpet, North Kodagu. Currently managed by the second and third generations, they serve an authentic South Indian breakfast spread including ghee masala dosae, onion dosae, idlis, vades, poori palya, and traditional coffee in a homely setting. Open for breakfast and lunch only; closed on Sundays."
@@ -35335,32 +35491,44 @@
                 {
                     "name": "Mange Curry",
                     "summary": "A tangy, unique wild mango curry that was the standout dish of the meal.",
-                    "price": "Rs. 180"
+                    "price": "Rs. 180",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Chidkan",
                     "summary": "Fiery and flavorful chicken preparation showcasing authentic regional spices.",
-                    "price": "Rs. 220"
+                    "price": "Rs. 220",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Baimbale Palya",
                     "summary": "A delicious seasonal bamboo shoot fry.",
-                    "price": "Rs. 140"
+                    "price": "Rs. 140",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Pork Chilli",
                     "summary": "A popular, flavorful spicy pork dish.",
-                    "price": "Rs. 270"
+                    "price": "Rs. 270",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Nallamalu Kanni",
                     "summary": "A traditional flavorful soup/broth starter.",
-                    "price": "Rs. 100"
+                    "price": "Rs. 100",
+                    "rating": 3.5,
+                    "iconic": false
                 },
                 {
                     "name": "Pandi Curry",
                     "summary": "Classic Kodava style dark pork curry.",
-                    "price": "Rs. 260"
+                    "price": "Rs. 260",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located in Madikeri, Thaliya offers authentic Kodava cuisine with lovely views of the town. Highlights include their exceptional wild mango curry (Mange Curry) and spicy local non-vegetarian delicacies."
@@ -35389,12 +35557,16 @@
                 {
                     "name": "Steamed Chicken Momos",
                     "summary": "Moist and tender steamed chicken momos.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Momo Chilli",
                     "summary": "Wok-fried momos tossed with sauces, onions, garlic, and chilies for a rich, spicy flavor.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Original Taste of Darjeeling is a street cart in Mangalore serving authentic and delicious momos. Popular menu options include tender steamed chicken momos and spicy, wok-fried chicken momo chilli."
@@ -35441,22 +35613,30 @@
                 {
                     "name": "Andres Passion (Passionfruit Vanilla Cold Brew)",
                     "summary": "A refreshing and unique cold brew infused with sweet-tart passionfruit and smooth vanilla flavours.",
-                    "price": "238"
+                    "price": "238",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "A strong, aromatic, and well-balanced traditional filter coffee.",
-                    "price": "85"
+                    "price": "85",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Tiramisu",
                     "summary": "A classic Italian coffee-flavoured layered dessert.",
-                    "price": "285"
+                    "price": "285",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Baguette Rusk",
                     "summary": "Crisp and crunchy toasted baguette rusk perfect for pairing with coffee.",
-                    "price": ""
+                    "price": "",
+                    "rating": 3.5,
+                    "iconic": false
                 }
             ],
             "summary": "Buco Caf\u00e9 is a contemporary new-age coffee shop located in Mallikatte, Mangaluru. Known for its pleasant ambiance, delicious artisan coffees, specialty cold brews, and baked goods, it serves as a great stop for evening coffee and desserts."
@@ -35484,12 +35664,16 @@
                 {
                     "name": "Steamed Chicken Momos",
                     "summary": "Nice and moist steamed chicken momos made in traditional Darjeeling style.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Momo Chilli",
                     "summary": "Wok-fried momos tossed with sauces, onions, garlic, and chilies for a rich flavor.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Original Taste of Darjeeling is a famous momo cart in Mallikatte, Mangalore, known for serving delicious Darjeeling-style steamed chicken momos and spicy wok-fried chilli momos."
@@ -35537,22 +35721,30 @@
                 {
                     "name": "Andres Passion",
                     "summary": "A refreshing passionfruit vanilla cold brew coffee.",
-                    "price": "Rs. 238"
+                    "price": "Rs. 238",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Baguette Rusk",
                     "summary": "Crispy baguette rusk that complements the coffee selection.",
-                    "price": ""
+                    "price": "",
+                    "rating": 3.5,
+                    "iconic": false
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "Classic freshly brewed filter coffee.",
-                    "price": "Rs. 85"
+                    "price": "Rs. 85",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Tiramisu",
                     "summary": "Classic coffee-flavoured layered dessert.",
-                    "price": "Rs. 285"
+                    "price": "Rs. 285",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Buco Caf\u00e9 is a vibrant new-age caf\u00e9 in Mangaluru offering artisan cold brews, traditional filter coffee, tiramisu, and crispy baguette rusks in a relaxed setting."
@@ -35581,37 +35773,51 @@
                 {
                     "name": "Kotte Kadubu",
                     "summary": "Steamed savory rice cakes prepared in jackfruit leaf cups, rated 9/10.",
-                    "price": "Rs. 20 per piece"
+                    "price": "Rs. 20 per piece",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Navane Khichdi",
                     "summary": "Healthy and comforting foxtail millet khichdi, rated 9/10.",
-                    "price": "Rs. 50"
+                    "price": "Rs. 50",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Neer Dosae",
                     "summary": "Soft, delicate, lacy rice crepes served fresh, rated 8.5/10.",
-                    "price": "Rs. 15 per piece"
+                    "price": "Rs. 15 per piece",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Mangalore Buns",
                     "summary": "Sweet and fluffy banana-infused deep-fried bread, rated 8/10.",
-                    "price": "Rs. 20 per piece"
+                    "price": "Rs. 20 per piece",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chattambade",
                     "summary": "Crispy and savory chana dal fritters, rated 8/10.",
-                    "price": "Rs. 5 per piece"
+                    "price": "Rs. 5 per piece",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chitranna",
                     "summary": "Flavorful seasoned rice dish, rated 8/10.",
-                    "price": "Rs. 40"
+                    "price": "Rs. 40",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Ottu Shavige",
                     "summary": "Fresh hand-pressed rice string hoppers, rated 7/10.",
-                    "price": "Rs. 20 per piece"
+                    "price": "Rs. 20 per piece",
+                    "rating": 3.5,
+                    "iconic": false
                 }
             ],
             "summary": "Karavali Thindis is a popular food truck in Mysuru operated by former medical representative Raghavendra Pai and his wife Naina. Starting their day at 3:30 AM, they serve delicious, authentic coastal Karnataka homestyle breakfast tiffins including Neer Dosae, Kotte Kadubu, Mangalore Buns, and millet dishes to early morning diners."
@@ -35639,17 +35845,23 @@
                 {
                     "name": "Catla Fry",
                     "summary": "Fantastic, crusty fried fish starter.",
-                    "price": "Rs. 80"
+                    "price": "Rs. 80",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Masala",
                     "summary": "Thick, textured chicken curry, ideal when paired with soft Ragi Mudde.",
-                    "price": "Rs. 120"
+                    "price": "Rs. 120",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Kurma",
                     "summary": "Rich, well-rounded curry featuring mutton cooked with just the right bite.",
-                    "price": "Rs. 230"
+                    "price": "Rs. 230",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "New Kaveri Hindu Military Hotel is a 50-year legacy, family-run hidden gem situated on the Mysuru-Coorg route in Hunsur. It is celebrated for serving hearty, flavorful, and honestly priced Karnataka military hotel non-vegetarian dishes."
@@ -35676,32 +35888,44 @@
                 {
                     "name": "Rice Idli",
                     "summary": "Soft rice idlis served with a spicy peanut chutney and white butter",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Red Rice Sagu Dosae",
                     "summary": "Flavorful red rice dosa roasted over a wood fire",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Moringa and Banana Blossom Masala Vade",
                     "summary": "Crunchy vada made with moringa and banana blossom",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Ven Pongal",
                     "summary": "Comforting and traditional South Indian rice-lentil dish",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Badam Halwa",
                     "summary": "Indulgent almond halwa sourced from Mysuru",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Bengaluru CBD Filter Coffee",
                     "summary": "Piping hot, authentic filter coffee brew",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Namma Filter Coffee & Tiffins in Domlur, Bengaluru, is a tiffin spot serving home-style South Indian breakfast items and traditional brews. Famous for soft idlis, wood-fired red rice sagu dosae, moringa banana blossom vada, and a variety of filter coffees."
@@ -35729,22 +35953,30 @@
                 {
                     "name": "Mutton Fry",
                     "summary": "Tender, flavorful pan-roasted mutton cooked with traditional home-style spices.",
-                    "price": "Rs. 130"
+                    "price": "Rs. 130",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Huralikattu",
                     "summary": "A rich, soulful horse gram extract slow-cooked over two days.",
-                    "price": "Rs. 50"
+                    "price": "Rs. 50",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Kurma",
                     "summary": "Rich and fragrant mutton kurma paired wonderfully with idlis or rice.",
-                    "price": "Rs. 150"
+                    "price": "Rs. 150",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chigli Chutney",
                     "summary": "A unique, fiery traditional Malenadu chutney made from red ants.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hallemane Family Restaurant, set in a 100-year-old bungalow in Mudigere, offers a genuine taste of Malenadu's rich culinary heritage. Led by Pavithra Gowda and an all-woman team, the restaurant serves delicious home-cooked classics ranging from slow-cooked huralikattu and mutton fry to exotic red ant chutney."
@@ -35772,27 +36004,37 @@
                 {
                     "name": "Mysore Masala Dosa",
                     "summary": "Crispy Bengaluru/Mysore style dosa served with potato masala and spicy chutney paste.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Sambar",
                     "summary": "Rich and flavorful traditional South Indian vegetable lentil stew.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Vade",
                     "summary": "Crispy fried savory lentil fritters served with chutney and sambar.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Kesari Bath",
                     "summary": "Classic sweet semolina bath cooked with ghee and aromatics.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "Piping hot classic South Indian filter coffee.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Kadri Caf\u00e9 Drive-In is a popular quick-service breakfast eatery in Mangaluru that incorporates Bengaluru-style tiffin items along with regional favorites like Mangalore buns. Known for its drive-in service, Mysore masala dosa, crispy vades, and piping hot filter coffee."
@@ -35822,22 +36064,30 @@
                 {
                     "name": "Tawa Mutton Chops",
                     "summary": "Incredibly juicy mutton tawa chops, rated 10/10.",
-                    "price": "Rs. 340"
+                    "price": "Rs. 340",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Haleem",
                     "summary": "Wonderfully subtle haleem made with mutton.",
-                    "price": "Rs. 210"
+                    "price": "Rs. 210",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Biryani",
                     "summary": "Pleasingly mild and flavorful biryani.",
-                    "price": "Rs. 345"
+                    "price": "Rs. 345",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Shezan Special Steak",
                     "summary": "Chicken steak served in a rich pepper and mushroom sauce.",
-                    "price": "Rs. 260"
+                    "price": "Rs. 260",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Opened in 1989 and originally located on Lavelle Road, Shezan is a beloved multi-cuisine 90s Bengaluru restaurant currently run on Cunningham Road by second-generation owners using home-style recipes. They offer a diverse menu featuring Mughlai, Continental, Steaks, and Indo-Chinese specialties."
@@ -35864,7 +36114,9 @@
                 {
                     "name": "MTR Lunch Thali",
                     "summary": "An epic vegetarian feast featuring over 20 items including Kosambri, Bendekayi Palya, Poori Sagoo, Mini Masala Dosa, Chitranna, Bisi Bele Bath, Anna Sambar, Rasam, Curd Rice, Fruit Salad with Ice Cream, Date Halwa, and Paan.",
-                    "price": "Rs. 357"
+                    "price": "Rs. 357",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Established in 1924 as the Brahmin Coffee Club, Mavalli Tiffin Rooms (MTR) at Lalbagh is a legendary Bengaluru culinary landmark synonymous with authentic Karnataka cuisine. Its famous MTR Lunch Thali offers an expansive multi-course South Indian vegetarian feast known for its high standards of quality, nostalgia, and rich culinary history."
@@ -35891,22 +36143,30 @@
                 {
                     "name": "Chinese Fried Chicken",
                     "summary": "Crispy fried half chicken, highly rated for its flavor and textures.",
-                    "price": "Rs. 340"
+                    "price": "Rs. 340",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Prawns In Spicy Mala Sauce",
                     "summary": "Juicy prawns tossed in a rich, spicy mala sauce.",
-                    "price": "Rs. 465"
+                    "price": "Rs. 465",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Vegetables In White Sauce",
                     "summary": "Assorted fresh vegetables prepared in a smooth white sauce.",
-                    "price": "Rs. 275"
+                    "price": "Rs. 275",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chung Wah Fried Rice",
                     "summary": "Signature fried rice packed with flavors.",
-                    "price": "Rs. 295"
+                    "price": "Rs. 295",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Chung Wah on Residency Cross Road is one of Bengaluru's oldest standing popular Chinese restaurants, originally established in the 1980s. It remains a beloved spot for classic Indo-Chinese nostalgic dining."
@@ -35974,22 +36234,30 @@
                 {
                     "name": "Andres Passion (Passionfruit Vanilla Cold Brew)",
                     "summary": "Refreshing cold brew infused with passionfruit and vanilla flavors.",
-                    "price": "Rs. 238"
+                    "price": "Rs. 238",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Baguette Rusk",
                     "summary": "Crisp toasted baguette rusk, perfect to pair with coffee.",
-                    "price": ""
+                    "price": "",
+                    "rating": 3.5,
+                    "iconic": false
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "Traditional, aromatic South Indian filter coffee.",
-                    "price": "Rs. 85"
+                    "price": "Rs. 85",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Tiramisu",
                     "summary": "Classic Italian coffee-flavored layered dessert.",
-                    "price": "Rs. 285"
+                    "price": "Rs. 285",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Buco Caf\u00e9 is a contemporary new-age coffee shop in Mangaluru known for its specialty cold brews, coffee, rusk, and tiramisu dessert in a relaxed setting."
@@ -36019,22 +36287,30 @@
                 {
                     "name": "Crab Chilli",
                     "summary": "Delicious boneless deshelled crab meat tossed in a spicy, flavorful sauce.",
-                    "price": "Rs. 800"
+                    "price": "Rs. 800",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Limited Special Seafood Thali",
                     "summary": "A traditional seafood thali featuring paiya rava fry, authentic fish curries, and sides.",
-                    "price": "Rs. 430"
+                    "price": "Rs. 430",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Prawn Ghee Roast",
                     "summary": "Succulent prawns cooked in a rich, spicy GSB Konkani ghee roast masala.",
-                    "price": "Rs. 500"
+                    "price": "Rs. 500",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Pomfret Fry",
                     "summary": "Fresh pomfret pan-fried with traditional Konkani spice mix.",
-                    "price": "Rs. 800"
+                    "price": "Rs. 800",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Established in 1982, Hotel Fishland is Bengaluru's iconic seafood destination serving fresh catch cooked in simple, flavorful GSB Konkani and South Kanara styles. Highly recommended for fish thalis, boneless crab chilli, and ghee roast preparations."
@@ -36082,22 +36358,30 @@
                 {
                     "name": "Pork Pepper Fry",
                     "summary": "A standout Mangalorean dish rated a perfect 10/10 for its deep, impressive pepper flavor.",
-                    "price": "Rs. 380"
+                    "price": "Rs. 380",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Buff Chilli Fry",
                     "summary": "A rich and delicious spicy chilli fry featuring buff meat, rated 9/10.",
-                    "price": "Rs. 330"
+                    "price": "Rs. 330",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Pork Vindaloo",
                     "summary": "A classic Mangalorean Catholic specialty with great spicy and tangy flavors, rated 8.5/10.",
-                    "price": "Rs. 380"
+                    "price": "Rs. 380",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Tom\u2019s Special Mutton Curry",
                     "summary": "A hearty, flavor-packed signature mutton curry rated 8/10.",
-                    "price": "Rs. 430"
+                    "price": "Rs. 430",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Tom's Restaurant, originally spun out from Fatima Bakery in the 1980s, is an iconic Bengaluru eatery known for its meaty Mangalorean Catholic fare. After relocating to Brigade Road, it continues to impress with strong, traditional flavors in its pork pepper fry, buff chilli fry, and vindaloo."
@@ -38815,6 +39099,66 @@
                 }
             ],
             "summary": "Ramanna Hotel is a modest, 50-year-old eatery in Maddur celebrated for carrying forward late founder Ramanna's legacy through his grandson Nandesh. The rustic stop off the Mysuru highway is renowned for serving simple yet delicious wood-fired khali dosae paired with spicy red chilli chutney and onion palya."
+        }
+    ],
+    "https://maps.app.goo.gl/sEafUPiAwKcJLSSD6": [
+        {
+            "title": "From a Coffee Estate to a Bengaluru Caf\u00e9 | A Family\u2019s Food Story! The Estate Deli",
+            "link": "https://www.youtube.com/watch?v=R7SU_GEpnv4",
+            "description": "Welcome to another episode of The Review on Food Lovers TV.\n\nA caf\u00e9 with a coffee-estate legacy, family recipes and a few surprises on the menu. Now that's not your usual caf\u00e9!\n\nAt The Estate Deli in Indiranagar, Bengaluru, I meet Nafees and her sons, Rayaan and Zaid, whose family has roots going back six generations in the coffee estates of Chikkamagaluru.\n\nAfter running a caf\u00e9 in Chikkamagaluru for eight years, the family brought their coffee and food story to Bengaluru. Their coffee comes from their own estate, but it's their collection of Chikkamagaluru home-style specials that really caught my attention.\n\nI try the unusual Pashti served in a flavourful chicken broth, their hearty Heritage Bowl with mutton, rice and lentils, and some rather interesting bakes, including a chocolate croissant cake and a rose pistachio tea cake.\n\nThere's coffee, of course, and a lovely family story behind it all.\n\nSo, is The Estate Deli just another Bengaluru caf\u00e9, or is there something more brewing here? Join me as I find out.\n\nWhat I ate:\nRaw Papaya Salad\nRs. 389 \n7/10 \n\nHeritage Bowl\nRs. 499 \n8.8/10 \n\nPashti & Broth\nRs. 380 \n9/10 \n\nRose Pistachio Tea Cake\nRs. 230 \n9/10 \n\nChocolate Croissant Cake\nRs. 380 \n8/10 \n\nHappy Eating! \ud83d\ude4f\nKripal Amanna\nGourmet On The Road & Founder,\nFood Lovers TV\n\n\ud83d\udccd Details:\nThe Estate Deli, #3162, 60 feet, 12th Cross Rd, HAL 2nd Stage, Defence Colony, Indranagar, Bengaluru, Karnataka 560008; Tel: +91 78993 45047\nTimings: 11AM TO 11PM \nGoogle Maps: https://maps.app.goo.gl/sEafUPiAwKcJLSSD6   \n\n\u2764\ufe0f SUPPORT FOOD LOVERS TV \u2764\ufe0f\nIf you enjoyed this video, please consider supporting Food Lovers TV by joining our membership community on YouTube by hitting the \u2018Join\u2019 button below or on the home page. You could pledge a nominal sum and receive special privileges like behind-the-scenes footage, shoot updates, access to live Q&A's and more. You could also support us on our Patreon page.\n\ud83d\udd17https://www.youtube.com/channel/UC-Lq6oBPTgTXT_K-ylWL6hg/join\nhttps://www.patreon.com/foodloverstv\n\nOur vision at Food Lovers TV is to be India\u2019s most vibrant, and more importantly, trusted food content platform. As you may be aware, content on Food Lovers TV is free of commercial constraints as guided by our credo: truth in food. We seek out deserving stories to be told sans any financial consideration from eateries featured. We have chosen not to put up a paywall as we want our rich content to remain accessible to all. Independent food journalism \u2013 free for everyone, supported by those who can.\n\nYou can also make a one-time, direct contribution via UPI to our bank account (UPI details as below)\nA/c name: Hospitality Initiatives India Pvt. Ltd.\neditor-foodlovers.in@okhdfcbank\nPlease email the transfer details to info@foodlovers.in once you have made a contribution.\n\nNote: This is purely voluntary, no compulsions.\nThank you.\nTeam FLTV\n\ud83d\ude4f\ud83d\ude0b\n\n\ud83d\udd17Subscribe: https://www.youtube.com/@FoodLoversTV\nConnect: \ud83d\udcf8 Instagram: https://www.instagram.com/foodloversindia\nhttps://www.instagram.com/kripalamanna\n\ud83d\udcd8 Facebook: https://www.facebook.com/foodloversmag\nSubscribe To our second channel at https://www.youtube.com/c/KripalAmannaVlogs\n\n#TheReview #TheEstateDeli #BengaluruFood #BangaloreFood #BengaluruCafes #BangaloreCafes #Indiranagar #IndiranagarFood #BangaloreFoodies #BengaluruFoodies #Chikkamagaluru #ChikmagalurCoffee #CoffeeEstate #EstateCoffee #SpecialtyCoffee #CoffeeLovers #CafeCulture #CafeHopping #BangaloreFoodReview #FoodReview #FoodDiscovery #KarnatakaFood #HeritageFood #HomeRecipes #FoodLoversTV #KripalAmanna",
+            "transcription": "No transcript available (type object 'YouTubeTranscriptApi' has no attribute 'list_transcripts')",
+            "lat": 12.9694095,
+            "long": 77.6332798,
+            "rest_name": "The Estate Deli",
+            "address": "#3162, 60 feet, 12th Cross Rd, HAL 2nd Stage, Defence Colony, Indranagar, Bengaluru, Karnataka 560008",
+            "ph_no": "+91 78993 45047",
+            "cuisine": [
+                "Caf\u00e9",
+                "Karnataka",
+                "Chikkamagaluru",
+                "Desserts",
+                "Coffee"
+            ],
+            "price": "$$",
+            "v_n_ng": "Non-veg",
+            "best_dishes": [
+                {
+                    "name": "Raw Papaya Salad",
+                    "summary": "Refreshing raw papaya salad",
+                    "price": "Rs. 389",
+                    "rating": 3.5,
+                    "iconic": false
+                },
+                {
+                    "name": "Heritage Bowl",
+                    "summary": "Hearty Heritage Bowl served with mutton, rice, and lentils",
+                    "price": "Rs. 499",
+                    "rating": 4.5,
+                    "iconic": false
+                },
+                {
+                    "name": "Pashti & Broth",
+                    "summary": "Unusual Pashti served in a rich and flavourful chicken broth",
+                    "price": "Rs. 380",
+                    "rating": 4.5,
+                    "iconic": true
+                },
+                {
+                    "name": "Rose Pistachio Tea Cake",
+                    "summary": "Delicate and fragrant rose pistachio tea cake",
+                    "price": "Rs. 230",
+                    "rating": 4.5,
+                    "iconic": false
+                },
+                {
+                    "name": "Chocolate Croissant Cake",
+                    "summary": "Interesting baked dessert combining chocolate croissant into a cake format",
+                    "price": "Rs. 380",
+                    "rating": 4,
+                    "iconic": false
+                }
+            ],
+            "summary": "The Estate Deli brings six generations of coffee estate legacy and authentic Chikkamagaluru home-style specials to Indiranagar, Bengaluru. Run by Nafees and her sons, Rayaan and Zaid, the caf\u00e9 features their own estate-grown coffee along with unique home recipes such as Pashti with chicken broth and mutton Heritage Bowl."
         }
     ]
 }
