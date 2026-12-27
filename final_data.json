@@ -177,7 +177,9 @@
         {
           "name": "Ragi Idli",
           "summary": "A delicious and healthy millet-based steamed rice cake.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Dhanyam Caf\u00e9 in Jayanagar, Bengaluru, is a vegetarian millet cafe serving healthy South Indian breakfast, tiffin, and lunch options like delicious Ragi Idli."
@@ -13960,12 +13962,16 @@
         {
           "name": "Andhra Bhojanam",
           "summary": "A lavish traditional Andhra style thali/meal.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Biryani",
           "summary": "Flavorful Andhra style biryani.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Mayuri on Neeladri Road, Bengaluru, offers a lavish Andhra lunch experience featuring traditional Andhra bhojanam and biryani."
@@ -13987,27 +13993,37 @@
         {
           "name": "Veg Bhojanam",
           "summary": "Sumptuous traditional Andhra vegetarian meals with pappula podi, kakarakaya chutney, pachadi, pappu, koora, and more.",
-          "price": "Rs. 279"
+          "price": "Rs. 279",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Andhra Chilli Chicken",
           "summary": "Classic and spicy Andhra-style chilli chicken.",
-          "price": "Rs. 329"
+          "price": "Rs. 329",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Mamdekayi Mamsam",
           "summary": "Tender mutton cooked with tangy pickled green mango.",
-          "price": "Rs. 399"
+          "price": "Rs. 399",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Chicken Biryani",
           "summary": "Flavorful Nellore-style chicken biryani.",
-          "price": "Rs. 329"
+          "price": "Rs. 329",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Mutton Biryani",
           "summary": "Rich Nellore-style mutton biryani.",
-          "price": "Rs. 399"
+          "price": "Rs. 399",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Located in Electronic City, Bengaluru, Mayuri offers a classic Andhra meal experience featuring rich Andhra Bhojanam and signature spicy non-vegetarian dishes like Mamdekayi Mamsam and Nellore-style Biryani."
@@ -31351,17 +31367,23 @@
         {
           "name": "Goli Bajje",
           "summary": "Crispy and soft Mangalorean style fried flour fritters.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Mangalore Buns",
           "summary": "Sweet and fluffy banana-based deep-fried puri.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Coffee",
           "summary": "Traditional South Indian style coffee.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Anmol is a popular vegetarian restaurant in Mangaluru renowned for serving delicious local Mangalorean breakfast items and snacks like Goli Bajje, Mangalore Buns, and filter coffee."
@@ -31385,17 +31407,23 @@
         {
           "name": "Heengana",
           "summary": "A traditional GSB delicacy served for breakfast.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Dali Tove",
           "summary": "A classic GSB style comforting lentil/dal dish.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chikoo Sheera",
           "summary": "A sweet breakfast treat made with semolina and sapodilla (chikoo).",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Anmol is a 25-year-old popular vegetarian restaurant in Mangaluru renowned for serving authentic GSB delicacies for breakfast, including Heengana, Dali Tove, and Chikoo Sheera."
@@ -31421,32 +31449,44 @@
         {
           "name": "Shavige Dali Tove",
           "summary": "Vermicelli served with comforting, seasoned lentils dish.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Tuppa Dosae",
           "summary": "Crispy South Indian dosa prepared richly with aromatic ghee.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chikoo Sheera",
           "summary": "Sweet semolina pudding infused with natural sapota/chikoo flavor.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Shavige Heengana",
           "summary": "A unique GSB delicacy featuring vermicelli served with sweetened coconut milk subtly scented with asafoetida.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Mysore Masala Dosae",
           "summary": "Flavorful dosa with spicy chutney smear and savory potato filling.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Dahi Vada",
           "summary": "Soft lentil fritters soaked in spiced and sweetened yogurt.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Anmol is a iconic 25-year-old vegetarian eatery in Bejai, Mangalore, renowned for its traditional GSB delicacies and classic South Kanara breakfast items. Managed by owner Vasanth Kamath, this rustic local staple serves rich, comforting dishes like Shavige Heengana, Shavige Dali Tove, flavorful dosas, and fruity sheeras."
@@ -31470,7 +31510,9 @@
         {
           "name": "Chicken Kabab",
           "summary": "Served with spicy masala chillies, rated 10/10 by the reviewer.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "The Captain\u2019s Donne Biryani in Kadur, Chikkamagaluru is highly praised for serving a 10/10 chicken kabab with spicy masala chillies."
@@ -31493,7 +31535,9 @@
         {
           "name": "Mutton Donne Biryani",
           "summary": "Spicy Donne Biryani cooked using a unique local masala that contributes to its flavorful appeal.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "The Captain's Donne Biryani in Kadur, Chikkamagaluru serves flavorful and spicy Donne Biryani prepared with a unique signature masala."
@@ -31518,7 +31562,9 @@
         {
           "name": "Chikmagalur Donne Biryani",
           "summary": "A distinct yellowish-red biryani with flavours led by Byadgi chillies and a host of whole spices.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Captain's Donne Biryani in Chikkamagaluru comes highly recommended by locals for its distinct yellowish-red Chikmagalur-style biryani, flavoured heavily with Byadgi chillies and whole spices."
@@ -31541,22 +31587,30 @@
         {
           "name": "Chicken Kabab",
           "summary": "Perfectly fried and well-spiced crispy chicken kabab.",
-          "price": "Rs. 150"
+          "price": "Rs. 150",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Mutton Donne Biryani",
           "summary": "Unique Chikmagalur-style yellowish-red biryani led by Byadgi chillies and whole spices, cooked with a special masala pour-over process.",
-          "price": "Rs. 250"
+          "price": "Rs. 250",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Mutton Chops",
           "summary": "Richly spiced and tender mutton chops.",
-          "price": "Rs. 230"
+          "price": "Rs. 230",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Donne Biryani",
           "summary": "Flavorful local style chicken donne biryani.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Captain's Donne Biryani in Chikmagalur is famous for its unique regional take on donne biryani. Unlike the green masala biryani of Bengaluru, their biryani is yellowish-red, heavily flavored with Byadgi chillies and whole spices, and crafted using a signature pour-over masala technique by Master Harish Shetty."
@@ -31580,7 +31634,9 @@
         {
           "name": "Pad Kaprao",
           "summary": "A fiery and iconic Thai street food dish made with stir-fried holy basil and meat.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Phed Mark is a popular Bangkok restaurant co-founded by food blogger Mark Wiens, dedicated to serving intense and spicy authentic Thai Pad Kaprao."
@@ -31601,7 +31657,9 @@
         {
           "name": "Pad Kaprao",
           "summary": "A popular Thai stir-fry dish made with rice, protein (such as chicken, wagyu, or squid), sauces, basil, chillies, and topped with a crispy fried duck egg. Features customizable spice levels from 1 to 5.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Co-founded by renowned food YouTuber Mark Wiens, Phed Mark in Bangkok is famous for serving intensely flavorful and customizable Pad Kaprao. The eatery specializes in various protein options paired with aromatic Thai basil, chillies, and a signature rich duck egg, offering extreme spice levels for adventurous eaters."
@@ -31624,7 +31682,9 @@
         {
           "name": "Egg Hopper",
           "summary": "A delicious traditional Sri Lankan egg hopper featured in the video.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Salone Ceylone By Harpo is a Sri Lankan restaurant located in Bengaluru, known for serving delicious authentic Sri Lankan specialties including egg hoppers."
@@ -31662,37 +31722,51 @@
         {
           "name": "Banana Blossom Salad",
           "summary": "A fresh and delightfully balanced Sri Lankan style salad made with banana blossom.",
-          "price": "Rs. 240"
+          "price": "Rs. 240",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Prawn Vadai",
           "summary": "Crispy street-style prawn vadai presented with flair.",
-          "price": "Rs. 485"
+          "price": "Rs. 485",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Fish Cutlets",
           "summary": "Crispy and savory Sri Lankan style fish croquettes/cutlets.",
-          "price": "Rs. 480"
+          "price": "Rs. 480",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Yellow Cashew Curry",
           "summary": "A rich, creamy, and robustly flavoured vegetarian cashew curry.",
-          "price": "Rs. 540"
+          "price": "Rs. 540",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Yellow Prawn Curry",
           "summary": "Succulent prawns cooked in a deeply aromatic, classic Sri Lankan yellow curry sauce.",
-          "price": "Rs. 770"
+          "price": "Rs. 770",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Crab Curry",
           "summary": "An exceptional 10/10 rated Sri Lankan classic dish featuring fresh crab in a robust, spiced gravy.",
-          "price": "Rs. 1195"
+          "price": "Rs. 1195",
+          "rating": 5.0,
+          "iconic": true
         },
         {
           "name": "Watalappam",
           "summary": "A traditional Sri Lankan coconut jaggery custard dessert, often served at celebrations.",
-          "price": "Rs. 320"
+          "price": "Rs. 320",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Salone Ceylon By Harpo brings authentic Sri Lankan cuisine to Bengaluru near the New Airport Road. Manned by Sri Lankan chefs, the restaurant serves delicious street food bites, rich curries, fresh seafood, and traditional desserts in a cozy and comfortable setting."
@@ -31717,7 +31791,9 @@
         {
           "name": "Coffee",
           "summary": "Traditional and modern coffee blends crafted by a 50-year-old family-run store.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Vasavi Coffee Co. is a 50-year-old iconic coffee store in Chikkamagaluru. Currently managed by the third and fourth generations, they offer traditional coffee heritage while catering to newer coffee preferences."
@@ -31742,7 +31818,9 @@
         {
           "name": "Veg Burger",
           "summary": "A cleverly constructed all-veggie burger made with mushrooms that closely mimics the textures and rich flavours of a classic cheeseburger.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Drip And Drop Coffee is a popular caf\u00e9 located in JP Nagar, Bengaluru. It offers a great selection of coffee and vegetarian food, including a standout veggie mushroom burger that convincingly replicates the taste and texture of a cheeseburger."
@@ -31765,7 +31843,9 @@
         {
           "name": "Koppa Da Bun",
           "summary": "A soft, spicy, and cheesy Bengaluru-style take on the Korean bun prepared with a mix of local chillies.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Drip And Drop Coffee is a cafe located in JP Nagar, Bengaluru, founded by Gurudeep and Apeksha. They are popular for their unique 'Koppa Da Bun', an inventive spicy and cheesy Bengaluru take on the traditional Korean bun."
@@ -31789,27 +31869,37 @@
         {
           "name": "Mr Maillard Burger",
           "summary": "Savory mushroom burger cooked to perfection with rich, deeply caramelized flavors.",
-          "price": "Rs. 310"
+          "price": "Rs. 310",
+          "rating": 4.5,
+          "iconic": false
         },
         {
           "name": "Orange Cold Brew",
           "summary": "Refreshing cold brew infused with bright, citrusy orange notes.",
-          "price": "Rs. 220"
+          "price": "Rs. 220",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Mixed Milk Latt\u00e9",
           "summary": "Smooth and balanced espresso-based latte prepared using a combination of milks.",
-          "price": "Rs. 210"
+          "price": "Rs. 210",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Koppa Da Bun",
           "summary": "Spicy, uniquely seasoned Korean-inspired savory bun.",
-          "price": "Rs. 237"
+          "price": "Rs. 237",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Iced Mango Matcha Latt\u00e9",
           "summary": "Vibrant and refreshing drink layered with fruity mango and earthy matcha.",
-          "price": "Rs. 271"
+          "price": "Rs. 271",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Drip And Drop Coffee in JP Nagar, Bengaluru is an elevated specialty coffee shop and caf\u00e9 founded by coffee connoisseur Gurudeep. Built ground-up from a cloud kitchen concept, the caf\u00e9 offers a wide range of pour-overs, cold brews, and innovative espresso drinks alongside cooked-to-order artisanal eats like bagels, burgers, and Korean buns."
@@ -31855,22 +31945,30 @@
         {
           "name": "Mutton Chatpata Chops",
           "summary": "Tender, tangy, and flavorful mutton chops cooked with chatpata spices.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Kidney",
           "summary": "Flavorful and well-spiced kidney fry preparation.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Biryani",
           "summary": "A rich and aromatic bachelor-style chicken biryani.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Pepper Mutton",
           "summary": "Spicy and pepper-forward mutton dish cooked to perfection.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": false
         }
       ],
       "summary": "Located inside a 130-year-old wrestling arena in Shivajinagar, Bengaluru, Pahilwani Handi offers authentic Dakhni Muslim Bachelor Centre (BC) cuisine known for its hearty mutton chops, organ meats, and traditional recipes."
@@ -31896,22 +31994,30 @@
         {
           "name": "Khaima Unde",
           "summary": "Flavorful minced mutton meatball preparation cooked in traditional Malenadu style.",
-          "price": "Rs. 180"
+          "price": "Rs. 180",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Mutton Chops",
           "summary": "Tender and rustic mutton chops steeped in home-style spices.",
-          "price": "Rs. 230"
+          "price": "Rs. 230",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Chicken Chops",
           "summary": "Homely and rich chicken chops with traditional coastal/Malnad flavor profile.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Mutton Liver Fry",
           "summary": "Spiced and pan-fried mutton liver.",
-          "price": "Rs. 160"
+          "price": "Rs. 160",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Balu's Hallimane Hotel is a rustic eatery located on the Chikmagalur-Mudigere road, run by Balraj Gowda and his family. The restaurant specializes in serving tasty, traditional, and authentic non-vegetarian Malenadu fare with a focused and wholesome menu."
@@ -31936,12 +32042,16 @@
         {
           "name": "Whole Wheat Bread",
           "summary": "Freshly baked healthy bread prepared from 100% organic whole wheat in their live bakery.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Pure A2 Milk Ice Cream",
           "summary": "Rich and pure ice cream made using A2 milk from pure desi cows.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Organic Mandya is a farmer-empowerment organic movement turned store and cafe chain. Their Whitefield location features a live bakery and organic cafe offering 100% organic produce, fresh whole wheat breads, pure desi ghee, paneer, and A2 milk ice creams."
@@ -31967,27 +32077,37 @@
         {
           "name": "Khoa Dilpasand",
           "summary": "Rich yet balanced, sweet khoa filled pastry.",
-          "price": "Rs. 80 per piece"
+          "price": "Rs. 80 per piece",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Varqi Biscuit",
           "summary": "Light-as-air, flaky layered traditional bakery biscuit.",
-          "price": "Rs. 280 per kilo"
+          "price": "Rs. 280 per kilo",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Baked Dum Puri",
           "summary": "Baked halwa-stuffed crispy pastry puri.",
-          "price": "Rs. 20 per piece"
+          "price": "Rs. 20 per piece",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Badam Khara Biscuit",
           "summary": "Savory and spicy almond cookie.",
-          "price": "Rs. 320 per kilo"
+          "price": "Rs. 320 per kilo",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Puff",
           "summary": "Flaky puff pastry stuffed with a spiced chicken savory filling.",
-          "price": "Rs. 25 per puff"
+          "price": "Rs. 25 per puff",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Established in the 1940s in Mysuru, Azeezia Bakery is a iconic 75-year-old bakery renowned for its traditional pastries, freshly baked biscuits, khoa dilpasand, and savory puffs."
@@ -32013,32 +32133,44 @@
         {
           "name": "Dal Pakwan",
           "summary": "Classic authentic Sindhi breakfast/snack dish served with crisp pakwans and flavorful dal.",
-          "price": "Rs. 185"
+          "price": "Rs. 185",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Sindhi Mutton",
           "summary": "Rich, comforting, and tender Sindhi style mutton curry.",
-          "price": "Rs. 380"
+          "price": "Rs. 380",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Koki",
           "summary": "Ghee roasted thick, seasoned Sindhi flatbread.",
-          "price": "Rs. 170"
+          "price": "Rs. 170",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Aloo Tuk",
           "summary": "Crispy, double-fried spiced potatoes, a classic Sindhi side dish.",
-          "price": "Rs. 150"
+          "price": "Rs. 150",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Bellary Chicken Bao",
           "summary": "Soft steamed bao filled with flavorful Bellary chicken.",
-          "price": "Rs. 285"
+          "price": "Rs. 285",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Gulab Jamun",
           "summary": "Sweet and soft gulab jamuns served hot.",
-          "price": "Rs. 80"
+          "price": "Rs. 80",
+          "rating": 3.5,
+          "iconic": false
         }
       ],
       "summary": "Agni Sagar in Seshadripuram, Bengaluru, is a quaint eatery run by trained professional chef brothers Sagar and Akhil, serving home-style, authentic Sindhi delicacies based on their mother's recipes alongside a mix of Oriental and North Indian dishes. Highly recommended for rare, traditional Sindhi comfort food like Dal Pakwan, Koki, and Sindhi Mutton."
@@ -32063,22 +32195,30 @@
         {
           "name": "Naati Koli Biryani",
           "summary": "Unique country chicken biryani cooked with a wet masala of greens and spices over an hour and a half (available on Wednesdays).",
-          "price": "Rs. 210"
+          "price": "Rs. 210",
+          "rating": 5.0,
+          "iconic": true
         },
         {
           "name": "Mutton Curry",
           "summary": "Delicious and tender mutton gravy.",
-          "price": "Rs. 210"
+          "price": "Rs. 210",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Boti Gojju",
           "summary": "Flavorful and spicy mutton boti preparation.",
-          "price": "Rs. 160"
+          "price": "Rs. 160",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kaal Soup",
           "summary": "Nourishing leg soup cooked with spices.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Rajesh Biryani Hotel in Ramanagara is renowned for its signature Naati Koli (country chicken) Biryani, prepared using a self-taught recipe with a special wet green masala by owner Rajesh. The restaurant also serves a range of local Naati non-vegetarian specialties like Mutton Curry, Boti Gojju, and Kaal Soup. Note that Naati Koli Biryani is served exclusively on Wednesdays."
@@ -32104,22 +32244,30 @@
         {
           "name": "Charmuri (New Style)",
           "summary": "An elaborate and flavor-packed puffed rice chaat creation.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Mango Masala (Amboli Pachodi)",
           "summary": "Spicy, tangy, and refreshing raw mango preparation.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Charmuri (Old Style)",
           "summary": "Traditional old-fashioned puffed rice chaat reminiscent of village fairs.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Cucumber Salad",
           "summary": "Refreshing local Mangalorean cucumber spiced salad.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Gokul Charmuri (Kamath Condiments) is a iconic street food spot on Car Street in Mangaluru, serving a variety of traditional and inventive charmuri (puffed rice chaat), boiled-rice charmuri, raw mango masala, and spicy cucumber salads."
@@ -32144,32 +32292,44 @@
         {
           "name": "Mutton Palav",
           "summary": "Rich and fragrant mutton palav prepared using generational family recipes.",
-          "price": "Rs. 180 (half portion)"
+          "price": "Rs. 180 (half portion)",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Mutton Chops Curry",
           "summary": "Flavorful, rich mutton chops curry.",
-          "price": "Rs. 280"
+          "price": "Rs. 280",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kshatriya Kabab",
           "summary": "Crispy kabab influenced by the family's Bhavsar Maratha heritage.",
-          "price": "Rs. 100 (half portion)"
+          "price": "Rs. 100 (half portion)",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Khaima Unde Curry",
           "summary": "Delicious minced mutton meatball curry.",
-          "price": "Rs. 280"
+          "price": "Rs. 280",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Kaal Soup",
           "summary": "Traditional mutton leg soup full of authentic flavor.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Catla Fry",
           "summary": "Crispy seasoned Catla fish fry.",
-          "price": ""
+          "price": "",
+          "rating": 3.5,
+          "iconic": false
         }
       ],
       "summary": "Hunsur Bedare\u2019s Kitchen is a rustic, family-run highway eatery in Hunsur serving traditional non-vegetarian South Indian food. The Bedare family cooks and serves recipes passed down through generations, incorporating subtle Bhavsar Maratha influences."
@@ -32193,7 +32353,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic, extremely soft and airy Mysore-style dosa served with a rich dollop of butter and fresh coconut chutney.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is one of Mysuru's most iconic heritage eateries, renowned for serving legendary, ultra-soft buttery dosas that are a staple of the city's culinary identity."
@@ -32215,7 +32377,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic soft, airy, and fluffy dosa topped with fresh white butter and served with flavorful sagu and chutney.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is one of Mysuru's most famous and iconic eateries, legendary for its unique, cloud-like soft dosas served with white butter and sagu."
@@ -32237,7 +32401,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic soft and fluffy butter dosa served with signature coconut chutney and vegetable sagu.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is one of Mysuru's most legendary traditional eateries, famously celebrated for its signature soft, melt-in-the-mouth butter dosas."
@@ -32259,7 +32425,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic, extremely soft, airy, and buttery dosa served with traditional coconut chutney.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is a legendary, iconic eatery in Mysuru famed for its signature soft and fluffy butter dosas."
@@ -32281,7 +32449,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic soft and fluffy butter dosa served with signature coconut chutney.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "An iconic legendary eatery in Mysuru famous for its melt-in-the-mouth soft Mylari dosas served topped with butter alongside coconut chutney."
@@ -32303,7 +32473,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic soft, airy, and fluffy dosa served with fresh white butter and coconut chutney.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is a world-famous legendary eatery in Mysuru, renowned for its signature soft and pillowy dosas served topped with fresh white butter."
@@ -32325,7 +32497,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic soft and airy dosa served with butter and fresh coconut-chilli chutney.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "An iconic and legendary breakfast destination in Mysuru, famous for its signature soft, cloud-like Mylari dosas served generously with white butter."
@@ -32347,7 +32521,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic, exceptionally soft and airy butter dosa served with coconut chutney and butter.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is one of Mysuru's most legendary and iconic breakfast spots, world-famous for its uniquely soft, pillowy, and buttery dosas."
@@ -32369,7 +32545,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic soft and airy Mysuru-style dosa served with fresh white butter and coconut chutney.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "A food journey through Mysuru discovering traditional vegetarian culinary heritage, highlighted by the iconic fluffy dosas at Vinayaka Mylari, traditional home-style banana leaf meals, evening dry gobi, and classic Mysore Pak from legendary sweet shops."
@@ -32391,7 +32569,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic, soft, and buttery traditional Mysuru dosa.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is a legendary vegetarian spot in Mysuru famous for its iconic Mylari dosa, showcased as part of a traditional Mysuru food tour highlighting authentic local flavors."
@@ -32414,7 +32594,9 @@
         {
           "name": "Mylari Dosa",
           "summary": "Iconic soft, fluffy, butter-laden dosa served with coconut chutney and potato sagu.",
-          "price": ""
+          "price": "",
+          "rating": 5.0,
+          "iconic": true
         }
       ],
       "summary": "Vinayaka Mylari is an iconic food destination in Mysuru, legendary for its unique, pillowy soft butter dosas served with signature coconut chutney and flavorful sagu."
@@ -32440,32 +32622,44 @@
         {
           "name": "Chicken Biryani",
           "summary": "Flavourful local style biryani rated 8.5/10.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Pepper Chicken",
           "summary": "Spicy pepper-flavoured chicken dish, rated 8/10.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Chilli",
           "summary": "Savory chicken cooked with chillies, rated 7.7/10.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Mutton boti",
           "summary": "Traditional organ meat specialty, rated 7.5/10.",
-          "price": ""
+          "price": "",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Kabab",
           "summary": "Crispy fried spice-marinated chicken kabab, rated 7/10.",
-          "price": ""
+          "price": "",
+          "rating": 3.5,
+          "iconic": false
         },
         {
           "name": "Thale Mamsa",
           "summary": "Mutton head meat dish cooked in local spices, rated 7/10.",
-          "price": ""
+          "price": "",
+          "rating": 3.5,
+          "iconic": false
         }
       ],
       "summary": "JK Fast Food is a 42-year-old neighbourhood eatery in Bokkapatna, Mangalore, run by Jayanna. The food is home-cooked and brought to the shop to serve every evening starting at 5 PM. Known for simple, hearty non-vegetarian delights like Chicken Biryani, Pepper Chicken, and Mutton Boti at very reasonable prices."
@@ -32490,42 +32684,58 @@
         {
           "name": "Mutton Seekh Kebab",
           "summary": "Juicy and flavor-packed minced mutton kebabs prepared with Old Delhi spices.",
-          "price": "Rs. 299"
+          "price": "Rs. 299",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Chicken Tikka",
           "summary": "Succulent chicken pieces marinated in spices and grilled to perfection.",
-          "price": "Rs. 185"
+          "price": "Rs. 185",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Safed Butter Chicken",
           "summary": "A rich, creamy, white-gravy variation of butter chicken.",
-          "price": "Rs. 199"
+          "price": "Rs. 199",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Mutton Malai Kebab",
           "summary": "Tender mutton kebabs infused with cream and subtle aromatic spices.",
-          "price": "Rs. 369"
+          "price": "Rs. 369",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Korma",
           "summary": "Traditional Old Delhi style rich chicken korma curry.",
-          "price": "Rs. 199"
+          "price": "Rs. 199",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Angara",
           "summary": "A smoky, spicy chicken curry packed with robust flavors.",
-          "price": "Rs. 199"
+          "price": "Rs. 199",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Afghani Korma",
           "summary": "Creamy and mildly spiced Afghan-style chicken gravy.",
-          "price": "Rs. 199"
+          "price": "Rs. 199",
+          "rating": 4.0,
+          "iconic": false
         },
         {
           "name": "Chicken Biryani",
           "summary": "Aromatic Mughlai biryani prepared with fragrant rice and tender chicken.",
-          "price": "Rs. 189"
+          "price": "Rs. 189",
+          "rating": 4.0,
+          "iconic": false
         }
       ],
       "summary": "Zafrani Darbar in HSR Layout, Bengaluru, is run by Mrs. Rizwana, a former home caterer from Old Delhi. The restaurant brings authentic Old Delhi Mughlai flavors to Bengaluru, serving a variety of kebabs, rich kormas, and aromatic biryanis prepared with hand-crafted spice mixes and traditional cooking techniques."
@@ -32551,12 +32761,16 @@
         {
           "name": "Mangalore Buns",
           "summary": "A soft, fluffy, slightly sweet banana-infused fried bread traditional to coastal Karnataka.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         },
         {
           "name": "Goli Bajji",
           "summary": "Crispy on the outside, soft on the inside flour fritters served with coconut chutney.",
-          "price": ""
+          "price": "",
+          "rating": 4.5,
+          "iconic": true
         }
       ],
       "summary": "Mitra Samaj is an iconic, historic eatery located near the Sri Krishna Temple in Udupi, renowned for serving classic, authentic Udupi vegetarian breakfast items and traditional snacks."
