@@ -33596,27 +33596,37 @@
                 {
                     "name": "Butter Mysore Pak",
                     "summary": "A rich, melt-in-the-mouth classic sweet made with single-thread sugar syrup, rich khova, gram flour, ghee, and generous amounts of butter.",
-                    "price": "Rs. 35 per piece"
+                    "price": "Rs. 35 per piece",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Benne Masala Dosae",
                     "summary": "Old-fashioned butter dosa smeared with fiery kempu chutney, stuffed with potato palya, and sprinkled with chutney pudi.",
-                    "price": "Rs. 100"
+                    "price": "Rs. 100",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Badam Halwa",
                     "summary": "Rich and delicious classic almond halwa.",
-                    "price": "Rs. 30 per cup"
+                    "price": "Rs. 30 per cup",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Idli & Vade",
                     "summary": "Steamed idli and crispy vada served with an addictive South Canara-style sambar.",
-                    "price": "Rs. 24 (Idli), Rs. 40 (Vade)"
+                    "price": "Rs. 24 (Idli), Rs. 40 (Vade)",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Kesari Bath",
                     "summary": "A glistening, sweet semolina delicacy.",
-                    "price": "Rs. 50"
+                    "price": "Rs. 50",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Established in 1956, Indra Caf\u00e9 Paras is a iconic fourth-generation restaurant and sweet institution in Mysuru. It is best known for its mouthwatering Butter Mysore Pak crafted in-house, alongside nostalgic South Indian breakfast items like Benne Masala Dosa and Idli-Vade served with addictive South Canara-style sambar."
@@ -33644,22 +33654,30 @@
                 {
                     "name": "Nati Koli Palav",
                     "summary": "Rustic country chicken palav cooked in small batches blending long-grain Basmati and short-grain Kolam rice.",
-                    "price": "Rs. 220"
+                    "price": "Rs. 220",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Liver + Country Eggs",
                     "summary": "Flavorful liver dish served alongside country chicken eggs.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Khaima Curry",
                     "summary": "Traditional spiced minced meat curry.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Chops Curry",
                     "summary": "Tender mutton chops prepared in a rich, flavorful gravy.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Supriya Mess is a 30-year-old iconic eating house in Mysuru celebrated for its rustic, home-style non-vegetarian delicacies. They prepare their signature Nati Koli Palav in small 2-kilogram batches to ensure peak freshness alongside a delicious selection of mutton, chicken, and offal dishes."
@@ -33687,37 +33705,51 @@
                 {
                     "name": "7 Cups Barfi",
                     "summary": "Seasonal signature sweet barfi made with traditional homemaker sensibilities.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Three In One Platter",
                     "summary": "Combination platter containing Saral Uppitu, Kesari Bath, and Khara Bath.",
-                    "price": "Rs. 90"
+                    "price": "Rs. 90",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Idli Sambar Chutney",
                     "summary": "Pillow-soft idlis served with coconut chutney and dunk-worthy sambar.",
-                    "price": "Rs. 40"
+                    "price": "Rs. 40",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Masala Dosae",
                     "summary": "Comforting, true-to-home onion masala dosa built for daily breakfast.",
-                    "price": "Rs. 70"
+                    "price": "Rs. 70",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Kai Haal Ganji",
                     "summary": "Comforting bowl of rice porridge made with rich coconut milk and served with ghee.",
-                    "price": "Rs. 50"
+                    "price": "Rs. 50",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Mangalore Buns",
                     "summary": "Hearty, pillow-soft, sweet wheat and banana-based Mangalore buns.",
-                    "price": "Rs. 50"
+                    "price": "Rs. 50",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "CCBC Coffee",
                     "summary": "Filter coffee prepared with raw milk and fresh brews without sugar.",
-                    "price": "Rs. 50"
+                    "price": "Rs. 50",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Founded by retired engineer Mr. Murthy and his wife Mrs. Vani, CCBC Caf\u00e9 in Mysuru serves wholesome, simple South Indian tiffin fare prepared with strict cooking ethics and zero oil reuse. Over the years, this cozy eatery has grown into a beloved community spot where patrons gather for fresh filter coffee, soft idlis, and comforting homestyle meals."
@@ -33745,12 +33777,16 @@
                 {
                     "name": "Mutton Palav",
                     "summary": "Traditional wood-fired Bannur mutton palav cooked with halli tuppa and dum cooked over charcoal.",
-                    "price": "Rs. 220"
+                    "price": "Rs. 220",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Kurma",
                     "summary": "Richly spiced mutton gravy cooked over wood fires, featuring glistening chunks of Bannur mutton fat.",
-                    "price": "Rs. 180"
+                    "price": "Rs. 180",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Mahesh Military Hotel in Bannur is a renowned 30-year-old village kitchen known for its authentic, wood-fired Bannur mutton palav and kurma. Run by Nagabhushan and his father Ramegowda, this rustic eatery serves rich, traditional meat dishes on leaf plates, available on Tuesdays, Fridays, and Sundays."
@@ -33778,7 +33814,9 @@
                 {
                     "name": "Hollige Bale Yele Oota",
                     "summary": "A wholesome, traditional 18-item sattvic banana leaf meal prepared completely without onion and garlic, served with sweet holige.",
-                    "price": "Rs. 320"
+                    "price": "Rs. 320",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Sandhya's House is an ancestral home in Mysuru offering a traditional 18-item sattvic vegetarian banana leaf meal. Cooked fresh by an all-woman team without onion and garlic, it delivers an authentic and comforting taste of South Indian culinary heritage."
@@ -33806,22 +33844,30 @@
                 {
                     "name": "Chicken Palav",
                     "summary": "Comforting and aromatic home-style chicken palav with flavorful rice masala.",
-                    "price": "Rs. 160"
+                    "price": "Rs. 160",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Palav",
                     "summary": "Traditional, rich, home-cooked mutton palav made with secret family recipe.",
-                    "price": "Rs. 220"
+                    "price": "Rs. 220",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Chops",
                     "summary": "Homestyle chicken chops cooked in a fragrant green masala.",
-                    "price": "Rs. 140"
+                    "price": "Rs. 140",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Khaima",
                     "summary": "Rich and flavorful mince meat khaima curry.",
-                    "price": "Rs. 50"
+                    "price": "Rs. 50",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Ajji Mane Palav is a 75-year-old hidden home dining experience located in Nazarbad, Mysuru. Run across generations by Mrs. Saraswathy and her family, they serve comforting, authentic home-cooked chicken and mutton palav, chicken chops, and khaima curry served on leaf plates (patravalis) in a traditional home environment."
@@ -33848,7 +33894,9 @@
                 {
                     "name": "Ragi Mudde Meals",
                     "summary": "Traditional home-cooked rural meal with ragi mudde, soft chapatis, upsaaru, basaaru, local vegetable preparations, sandige, spicy condiments, and buttermilk.",
-                    "price": "Rs. 70"
+                    "price": "Rs. 70",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Run by Mr. Bhaskar and Mrs. Rajeshwari for over forty years, Sri Durga Veg Mess offers authentic, home-cooked rural Karnataka hospitality. Operating out of an extension of their home enroute to Kabini, this small village eatery serves simple, wholesome vegetarian meals centered around ragi mudde, upsaaru, and traditional accompaniments."
@@ -33874,17 +33922,23 @@
                 {
                     "name": "Buff Momos",
                     "summary": "Fresh meat momos prepared entirely to order and steamed over a traditional wood fire until rich juices soak into delicate casing.",
-                    "price": "Rs. 100"
+                    "price": "Rs. 100",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Chowmein",
                     "summary": "Stir-fried Tibetan-style chicken noodles served at Dhasa Karma caf\u00e9.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken Thukpa",
                     "summary": "A comforting, soul-warming bowl of Tibetan noodle soup served with chicken.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located in the quiet Rabgaeling Tibetan Settlement near Nagarhole forest, these humble spots offer authentic Tibetan comfort food. Thupten is a home kitchen serving sensational wood-fired buff momos made to order, while Dhasa Karma offers soul-warming thukpa and delicious stir-fried chowmein."
@@ -33910,17 +33964,23 @@
                 {
                     "name": "Buff Momos",
                     "summary": "Fresh meat momos steamed to order over a traditional wood fire, packed with rich juices and served with chili chutney.",
-                    "price": "Rs. 100"
+                    "price": "Rs. 100",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Chowmein",
                     "summary": "Delicious stir-fried chicken noodles cooked Tibetan style.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Chicken Thukpa",
                     "summary": "A comforting, soul-warming bowl of Tibetan noodle soup.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located in the Rabgaeling Tibetan settlement near Nagarhole, these village eateries offer authentic Tibetan comfort food. Highlights include fresh wood-fired buff momos prepared out of a humble home kitchen at Thupten, as well as soul-warming thukpa and chowmein at Dhasa Karma."
@@ -33948,7 +34008,9 @@
                 {
                     "name": "Biryani",
                     "summary": "Heartwarming, traditional biryani served with humble and welcoming family hospitality.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "A heartwarming, small family-run military hotel in Bengaluru offering authentic biryani with exceptionally humble, gracious, and warm hospitality."
@@ -33974,17 +34036,23 @@
                 {
                     "name": "Chicken Biryani",
                     "summary": "Delicious biryani with rich, well-spiced biryani rice.",
-                    "price": "Rs. 150"
+                    "price": "Rs. 150",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Biryani",
                     "summary": "Highly recommended mutton biryani with exceptionally flavorful rice rated 9.5/10.",
-                    "price": "Rs. 310"
+                    "price": "Rs. 310",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Handi",
                     "summary": "Flavorful half portion mutton handi dish.",
-                    "price": "Rs. 250"
+                    "price": "Rs. 250",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "HHS & HMS Restaurant in Cubbonpet, Bengaluru, is a humble hidden gem famous for its flavor-packed biryanis prepared exclusively on Tuesdays, Wednesdays, and Fridays."
@@ -34012,17 +34080,23 @@
                 {
                     "name": "Mutton Thali",
                     "summary": "A sumptuous Nati-style meat feast featuring Kaal Soup, Mylari Dosae, Mutton Curry, Mutton Fry, and Mutton Palav.",
-                    "price": "\u20b9400"
+                    "price": "\u20b9400",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Palav",
                     "summary": "Described as the real ace in the deck of the mutton feast.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Mylari Dosae",
                     "summary": "Soft signature Mylari style dosa served as part of the thali.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Malgudi Mylari Mane in Koramangala, Bengaluru serves an authentic Nati-style Mutton Feast priced at \u20b9400. The thali includes a rich assortment of dishes such as Kaal Soup, Mylari Dosae, Mutton Curry, Mutton Fry, and standout Mutton Palav."
@@ -34048,7 +34122,9 @@
                 {
                     "name": "Mutton Thali",
                     "summary": "A sumptuous weekday lunch spread featuring nati-style mutton palav, mutton curry, mutton fry, and Mysuru-style Mylari dosae served with sagoo and chutney.",
-                    "price": "\u20b9400"
+                    "price": "\u20b9400",
+                    "rating": 5.0,
+                    "iconic": true
                 }
             ],
             "summary": "Malgudi Mylari Mane in Koramangala serves robust Nati-style flavours along with Mysore-inspired Mylari Dosae. The standout offering is their \u20b9400 Mutton Thali, available exclusively for weekday lunch, highlighted by an exceptional mutton palav, rich mutton curry, and succulent mutton fry."
@@ -34076,27 +34152,37 @@
                 {
                     "name": "Mangalorean Fish Thali",
                     "summary": "A loaded, value-for-money coastal fish thali featuring punchy Bunt-style spices.",
-                    "price": "\u20b9230"
+                    "price": "\u20b9230",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Silver Fish Rava Fry",
                     "summary": "Crunchy silver fish rava fry.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Kane Tava Fry",
                     "summary": "Flaky kane fish tava fried with coastal spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Prawn Ghee Roast",
                     "summary": "Rich prawn ghee roast prepared with authentic Bunt spices.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Tandoori Pomfret",
                     "summary": "Smoky tandoori cooked pomfret.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Salt and Shores in Koramangala, Bengaluru offers loaded and authentic Mangalorean seafood thalis and rich Bunt-style dishes like Prawn Ghee Roast and Kane Tava Fry at budget-friendly prices."
@@ -34124,22 +34210,30 @@
                 {
                     "name": "Seafood Thali",
                     "summary": "A high-value complete feast containing rice, fluffy neer dosae, fish fry (bolanjir rava fry), fish curry, veggies, rasam, chutneys, pickles, and crispy sandige.",
-                    "price": "Rs. 230"
+                    "price": "Rs. 230",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Prawn Ghee Roast",
                     "summary": "Classic Bunt-style prawn dish prepared with signature punchy spices.",
-                    "price": "Rs. 399"
+                    "price": "Rs. 399",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Kane Tava Fry",
                     "summary": "Authentic Bunt-style ladyfish tava fry with rich spices.",
-                    "price": "Rs. 300"
+                    "price": "Rs. 300",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Pomfret Tandoori",
                     "summary": "Tandoori pomfret spiced and grilled coastal style.",
-                    "price": "Rs. 700"
+                    "price": "Rs. 700",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Salt And Shores in Koramangala offers authentic and flavorful Mangalorean, Kundapur, and Bunt-style coastal seafood. Their standout offering is a complete Seafood Thali for just Rs. 230, alongside delicious a la carte dishes like Prawn Ghee Roast and Kane Tava Fry."
@@ -34165,17 +34259,23 @@
                 {
                     "name": "Chicken Pad Kaprow",
                     "summary": "A classic Thai basil dish that is warm, honest, and full of flavor.",
-                    "price": "Rs. 198 (add Rs. 29 for fried egg)"
+                    "price": "Rs. 198 (add Rs. 29 for fried egg)",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Mushroom Spaghetti Pad Kaprow",
                     "summary": "An intriguing and comforting pasta variation on the classic Pad Krapow.",
-                    "price": "Rs. 159"
+                    "price": "Rs. 159",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Thai Milk Tea",
                     "summary": "A refreshing traditional Thai beverage.",
-                    "price": "Rs. 129"
+                    "price": "Rs. 129",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Mai Prathum Thai Caf\u00e9 is a quaint, charming hidden gem in BTM Layout, Bengaluru, run by New, an authentic Thai cook, along with her Indian partner Akarsh and his sister Amisha. The caf\u00e9 offers a Krapow-focused menu featuring warm, honest, and flavorful home-style Thai food paired with lovely hospitality."
@@ -34203,17 +34303,23 @@
                 {
                     "name": "Pudi Thatte Idli",
                     "summary": "Melt-in-your-mouth soft Thatte Idli spiced with pudi and rich ghee.",
-                    "price": "Rs. 70"
+                    "price": "Rs. 70",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Masala Dosae",
                     "summary": "Crisp, golden dosa served with authentic chutneys and potato filling.",
-                    "price": "Rs. 80"
+                    "price": "Rs. 80",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Filter Coffee",
                     "summary": "Rich, authentic South Indian filter coffee.",
-                    "price": "Rs. 30"
+                    "price": "Rs. 30",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Founded by Mr. Nagaraj to serve travelers authentic Karnataka and Mysore-style vegetarian meals in Wayanad, Mysore Veg Caf\u00e9 sources milk, curd, and ghee directly from Nandini in Karnataka. Known for its Pudi Thatte Idli, crisp Masala Dosae, and classic filter coffee."
@@ -34242,22 +34348,30 @@
                 {
                     "name": "Mutton Baida Roti",
                     "summary": "Crispy and savory egg-coated flatbread filled with minced mutton, rated 9/10.",
-                    "price": "Rs. 320"
+                    "price": "Rs. 320",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Chicken Farcha",
                     "summary": "Lacy, egg-washed fried chicken popular in Parsi and Mumbai street cuisine, rated 8/10.",
-                    "price": "Rs. 270"
+                    "price": "Rs. 270",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Mutton Nihari",
                     "summary": "Rich and hearty slow-cooked mutton stew, rated 7.7/10.",
-                    "price": "Rs. 300"
+                    "price": "Rs. 300",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Russian Cutlet",
                     "summary": "Crunchy street-style cutlets served in both vegetarian and chicken variations.",
-                    "price": "Rs. 190"
+                    "price": "Rs. 190",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "The Bombay Chapter 003 attempts to capture the authentic, nostalgic flavors of Mumbai's Mohammed Ali Road and Bhendi Bazaar in South Bengaluru, serving classic Mughlai, Parsi, and Mumbai street foods alongside Pallonji's soda."
@@ -34284,12 +34398,16 @@
                 {
                     "name": "Kalthappa",
                     "summary": "A unique, thick rice bread slow-cooked over a wood fire, perfect for pairing with rich curries.",
-                    "price": ""
+                    "price": "",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Fish Curry",
                     "summary": "A robustly flavoured, traditional fish curry that serves as a top recommendation.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Established in 1971 by Mr. Hassanabba at the foothills of the Charmady Ghats, Hotel Charmady serves simple, soul-satisfying Coastal Karnataka fare like wood-fired Kalthappa and fresh fish curries. Beyond its food, the eatery is famous for Hassanabba's selfless decades-long work as a first responder rescuing accident victims in the region."
@@ -34316,22 +34434,30 @@
                 {
                     "name": "Gardenia Fresca",
                     "summary": "An exceptional vegetarian pizza rated 10/10 by Kripal Amanna.",
-                    "price": "Rs. 750"
+                    "price": "Rs. 750",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Burratta",
                     "summary": "A rich and flavorful pizza topped with fresh burrata cheese, rated 9/10.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Smoked Chicken",
                     "summary": "A non-vegetarian pizza featuring smoked chicken, rated 9/10.",
-                    "price": "Rs. 850"
+                    "price": "Rs. 850",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Gamberetti",
                     "summary": "A seafood pizza featuring prawns, rated 8.5/10.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 }
             ],
             "summary": "Rosmarino is a relatively new artisanal pizzeria helmed by one of Bengaluru's top chefs, located at Carlton Towers in Indiranagar. Featured as part of the Bengaluru Pizza Trail, it serves outstanding sourdough and wood-fired pizzas with fresh, premium ingredients."
@@ -39049,12 +39175,16 @@
                 {
                     "name": "Mangalore Buns",
                     "summary": "Fluffy, slightly sweet deep-fried bread made with banana and flour, served with chutney.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Goli Bajji",
                     "summary": "Crispy and light deep-fried fritters made with spiced flour batter.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located right in the historic Sri Krishna Temple complex in Udupi, Mitra Samaj is an iconic local institution famous for serving authentic, old-fashioned Udupi vegetarian snacks and breakfast items."
@@ -39082,12 +39212,16 @@
                 {
                     "name": "Mangalore Buns",
                     "summary": "Traditional sweet, soft banana puris popular in Udupi.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Goli Bajji",
                     "summary": "Crispy on the outside and soft inside fried fritters.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Located in the historic Krishna Matha neighbourhood in Udupi, Mitra Samaj is an iconic pure-vegetarian eatery renowned for its classic Udupi snacks, traditional recipes, and rich culinary heritage."
@@ -39115,12 +39249,16 @@
                 {
                     "name": "Mangalore Buns",
                     "summary": "Traditional sweet banana puri served hot with chutney.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Goli Bajji",
                     "summary": "Crispy, deep-fried flour fritters popular in Udupi.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Mitra Samaj is a historic and iconic pure-vegetarian eatery situated in the Sri Krishna Temple Complex in Udupi, renowned for its traditional Udupi breakfast items and classic local snacks."
@@ -39148,12 +39286,16 @@
                 {
                     "name": "Khaima Vade",
                     "summary": "Distinctive mutton keema vada with a crunchy exterior and soft, velvety inside, made using a 36-year-old family recipe.",
-                    "price": "Rs. 120 for a plate of four"
+                    "price": "Rs. 120 for a plate of four",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Mutton Palav",
                     "summary": "A delicious and rich mutton palav cooked to perfection.",
-                    "price": "Rs. 160 for half portion / Rs. 280 for full portion"
+                    "price": "Rs. 160 for half portion / Rs. 280 for full portion",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Hotel Guru Rohit Khaima Vade in Mysuru's Mandi Mohalla is a popular 36-year-old, three-generation eatery renowned for its signature Mutton Khaima Vade. Prepared using a mother's legacy recipe, the signature vada is slow-fried on a tawa to achieve a crisp exterior and soft, flavorful interior."
@@ -39183,22 +39325,30 @@
                 {
                     "name": "Gulab Jamun",
                     "summary": "Melt-in-the-mouth, highly rated classic sweet prepared with family tradition.",
-                    "price": "Rs. 28"
+                    "price": "Rs. 28",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Samosa and Chutney",
                     "summary": "Crispy traditional North Indian style samosas served with tangy chutney.",
-                    "price": "Rs. 28"
+                    "price": "Rs. 28",
+                    "rating": 4.5,
+                    "iconic": true
                 },
                 {
                     "name": "Kachori and Chutney",
                     "summary": "Flavorful, crispy fried savory kachoris paired with signature chutney.",
-                    "price": "Rs. 28"
+                    "price": "Rs. 28",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Milk Peda",
                     "summary": "Rich traditional sweet made with reduced milk.",
-                    "price": "Rs. 28"
+                    "price": "Rs. 28",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Established as a humble street side pushcart by Giradhari Lal from Mathura in the 1960s and moved to its present location in 1980, Samosa Centre is a 60-year-old iconic Mysuru eatery currently managed by his son, Naveen Lal. Famous for its North Indian snacks such as samosas, kachoris, and sweet delicacies like gulab jamuns and pedas."
@@ -39226,7 +39376,9 @@
                 {
                     "name": "Chicken Biryani",
                     "summary": "Delicious and honestly priced chicken biryani cooked with fresh green masala, secret spices, and finished with tuppa (ghee) based on a 40-year-old family recipe.",
-                    "price": "\u20b9130"
+                    "price": "\u20b9130",
+                    "rating": 4.5,
+                    "iconic": true
                 }
             ],
             "summary": "A small family-run military hotel eatery in North Bengaluru run by Manjanna and his family, serving authentic, clean, and remarkably affordable chicken biryani crafted from a 40-year-old traditional family recipe."
@@ -39255,32 +39407,44 @@
                 {
                     "name": "Vegetarian Meal",
                     "summary": "An extraordinary spread celebrating seasonal produce, family recipes, and GSB culinary traditions.",
-                    "price": "Rs. 300"
+                    "price": "Rs. 300",
+                    "rating": 5.0,
+                    "iconic": true
                 },
                 {
                     "name": "Patrode Gashi",
                     "summary": "Traditional dish featuring colocasia leaf rolls cooked in a rich, spiced coconut gravy.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.5,
+                    "iconic": false
                 },
                 {
                     "name": "Alvathi",
                     "summary": "A traditional GSB curry made on auspicious occasions using colocasia leaves and seasonal produce.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Podis",
                     "summary": "Crispy fried vegetable fritters made fresh with seasonal ingredients.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Doodh Pak",
                     "summary": "A delicious traditional dessert made with sweetened rich milk.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 },
                 {
                     "name": "Kashi Halwa",
                     "summary": "A classic sweet dish prepared using ash gourd.",
-                    "price": ""
+                    "price": "",
+                    "rating": 4.0,
+                    "iconic": false
                 }
             ],
             "summary": "Kusum Lunch Home in Mangaluru serves authentic, traditional Goud Saraswat Brahmin (GSB) vegetarian meals celebrating seasonal local produce, family recipes, and handcrafted in-house masalas."
